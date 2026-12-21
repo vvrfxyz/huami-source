@@ -1,8 +1,8 @@
 {
-  "name": "huami1314 + hotd0g/worse_query 生态 (非官方镜像)",
-  "identifier": "com.local.huami1314.mirror.source",
-  "subtitle": "huami1314 · hotd0g / worse_query 生态 App 非官方 AltStore 源",
-  "description": "整理 huami1314 的 Facet / WCLab / BattLab / GestaltX 以及 GitHub 上适合 iOS 27.0.1 的 hotd0g / worse_query（含 blobswap）生态 App 的 Release IPA；下载链接直连各项目官方 GitHub Release，不经二次打包。由 GitHub Actions 每日自动同步。",
+  "name": "iOS 27 免越狱工具箱源",
+  "identifier": "com.vvrfxyz.ios27-toolbox.source",
+  "subtitle": "hotd0g / worse_query / blobswap 生态 App 非官方 AltStore 源",
+  "description": "收集 GitHub 上适合 iOS 27.0.1 的 hotd0g / worse_query / blobswap 免越狱生态 App（huami1314 系列 + 自定义工具箱 + 文件管理 + 系统调校）的 Release IPA；下载链接直连各项目官方 GitHub Release，不经二次打包。由 GitHub Actions 每日自动同步。",
   "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
   "website": "https://github.com/vvrfxyz/huami-source",
   "tintColor": "#1C1C1E",
@@ -535,6 +535,394 @@
           "localizedDescription": "> **免责声明：外卡测速专项，出问题自己解决，别找任何人。**\n\nCarrierSwitch 1.4.0 (9) 是首个 GitHub 公开版本：用于双卡 iPhone 的 `CarrierNBundle.bundle` 符号链接切换，支持 **CMCC / CMHK / CTM / NonPublic**。\n\n## 本次版本\n\n- **BundleLinks 总开关**：关闭时锁定 `0555` 且切卡按钮禁用；打开才临时解锁 `0755`。\n- 切换成功后，如果下方的“切换后锁定 BundleLinks”开着，会按原流程自动锁回 `0555`，总开关也自动回到关闭。\n- 自动识别当前蜂窝数据卡（CoreTelephony 订阅上下文 / descriptor，失败回退手动）。\n- 卡1/卡2 独立备份与恢复；只改所选卡的符号链接。\n- 内置 worse_query 与 hotd0g；另有 TrollStore no-sandbox 版本。\n- 完整的源码、架构说明、测试与 GPL-3.0-or-later 许可。\n\n## 验证\n\n- 118 项主机检查、6 条 XCUITest 全部通过（iPhone 17 / iOS 27.2 模拟器，Xcode 27.2）。\n- GitHub Actions CI 通过。\n- 真机覆盖有限，详见 [VERIFICATION.md](https://github.com/campsv/CarrierSwitch/blob/main/VERIFICATION.md)。\n\n## 安装\n\n- `CarrierSwitch.ipa`：双通道版，用你的证书重签并保留 App Group entitlement。\n- `CarrierSwitch-hotd0g-only.ipa`：无 App Group 的备选版。\n- `CarrierSwitch-trollstore.tipa`：TrollStore 版（no-sandbox）。\n- `SHA256SUMS.txt`、`BUILD-INFO.txt`、源码包见本 Release 附件。\n\n**只改符号链接，不提供 carrier bundle 文件，不保证信号/网络效果。请先读 README 的兼容性与限制。**",
           "downloadURL": "https://github.com/campsv/CarrierSwitch/releases/download/v1.4.0/CarrierSwitch-hotd0g-only.ipa",
           "size": 1632331
+        }
+      ]
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "subtitle": "worse_query 文件浏览器 + Tweak 工具箱",
+      "localizedDescription": "Regitela 是基于 worse_query 的 iOS 文件浏览器与 tweak 工具箱：支持 iOS 17.0–18.7.1、26.0–26.7.2、27.0–27.2.1（iOS 17/18 与 26.0.x 需内核 Unlock，不支持 A18/M4/越狱设备）。需要签名保留 App Group（iLoader / AltStore Classic 可以；Sideloadly 或缺 App Group 的签名会全部功能失败）。",
+      "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/main/Artwork/AppIcon.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.1.1",
+      "versionDate": "2026-12-19T14:19:51Z",
+      "versionDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+      "size": 4147230,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildNumber": "1.1.1",
+          "date": "2026-12-19T14:19:51Z",
+          "localizedDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230
+        },
+        {
+          "version": "1.1.0",
+          "buildNumber": "1.1.0",
+          "date": "2026-12-13T21:39:13Z",
+          "localizedDescription": "## What's New in 1.1.0\r\n\r\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\r\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\r\n- **File viewers**: files open in a viewer that fits them - text editor, hex, property list editor, read-only SQLite browser or Quick Look - and the overflow menu switches the viewer and shows a file's info.\r\n- Localized into 17 languages.\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466
+        },
+        {
+          "version": "1.0.9",
+          "buildNumber": "1.0.9",
+          "date": "2026-12-06T20:19:06Z",
+          "localizedDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+          "size": 3863425
+        }
+      ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "静音通话录音提示音（hotd0g）",
+      "localizedDescription": "AirBeep 是静音 iOS 通话录音提示音的小工具：首次静音时自动备份原始提示音，提供“静音录音提示音”和“锁定缓存”两个开关，并可随时从备份恢复原音。支持 iOS 18.1+（README 标注 iOS 26.0–27.3 RC），基于 hotd0g。",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/AirBeep/main/airbeep/Assets.xcassets/AppIcon.appiconset/icon-light.png",
+      "tintColor": "#1080F0",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:37:36Z",
+      "versionDescription": "## [3.0.8] - 2026-12-15\n\n### English / Fixed\n- **Silencing no longer fails when a tone file is missing.** On some iOS 27\n  devices StopDisclosure.caf is absent or replaced by a folder; AirBeep now\n  skips unreadable optional files instead of failing and rolling back.\n\n### English / Changed\n- **iCloud Drive hint restored.** AirBeep still needs iCloud Drive. When the\n  tone files cannot be reached, the home screen again tells you to turn on\n  iCloud Drive for the Files app, and the note below the switches is back.\n- **Signature warning shows once.** The alert about a certificate\n  application-identifier that does not match the bundle id now appears on\n  first launch after install only, not every time the app opens.\n- Lock confirmation title unified to \"Lock cache\"; Chinese copy spacing fixed.\n\n---\n\n### 中文 / 修复\n- **提示音文件缺失时静音不再失败。** 部分 iOS 27 设备上 StopDisclosure.caf\n  缺失或被换成目录，AirBeep 现在会跳过读不到的可选文件，不再静音失败回滚。\n\n### 中文 / 变更\n- **恢复 iCloud 云盘提示。** AirBeep 仍需要开启 iCloud 云盘。无法访问提示音\n  文件时，首页会重新提示开启「文件」App 的 iCloud 云盘，开关下方的提醒也已恢复。\n- **签名提醒只弹一次。** 证书 application-identifier 与 bundle id 不一致的弹窗，\n  改为安装后首次打开时提示，不再每次打开都弹。\n- 锁定弹窗标题统一为「锁定缓存」，证书提示中文加空格。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildNumber": "3.0.8",
+          "date": "2026-12-15T01:37:36Z",
+          "localizedDescription": "## [3.0.8] - 2026-12-15\n\n### English / Fixed\n- **Silencing no longer fails when a tone file is missing.** On some iOS 27\n  devices StopDisclosure.caf is absent or replaced by a folder; AirBeep now\n  skips unreadable optional files instead of failing and rolling back.\n\n### English / Changed\n- **iCloud Drive hint restored.** AirBeep still needs iCloud Drive. When the\n  tone files cannot be reached, the home screen again tells you to turn on\n  iCloud Drive for the Files app, and the note below the switches is back.\n- **Signature warning shows once.** The alert about a certificate\n  application-identifier that does not match the bundle id now appears on\n  first launch after install only, not every time the app opens.\n- Lock confirmation title unified to \"Lock cache\"; Chinese copy spacing fixed.\n\n---\n\n### 中文 / 修复\n- **提示音文件缺失时静音不再失败。** 部分 iOS 27 设备上 StopDisclosure.caf\n  缺失或被换成目录，AirBeep 现在会跳过读不到的可选文件，不再静音失败回滚。\n\n### 中文 / 变更\n- **恢复 iCloud 云盘提示。** AirBeep 仍需要开启 iCloud 云盘。无法访问提示音\n  文件时，首页会重新提示开启「文件」App 的 iCloud 云盘，开关下方的提醒也已恢复。\n- **签名提醒只弹一次。** 证书 application-identifier 与 bundle id 不一致的弹窗，\n  改为安装后首次打开时提示，不再每次打开都弹。\n- 锁定弹窗标题统一为「锁定缓存」，证书提示中文加空格。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858
+        },
+        {
+          "version": "3.0.7",
+          "buildNumber": "3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "localizedDescription": "## [3.0.7] - 2026-12-14\n\n### English / Added\n- **Signature warning.** If the signed application-identifier does not match\n  the app's bundle id, a one-time alert says the two disagree and the app may\n  not work.\n\n### English / Fixed\n- **iCloud Drive carrier fallback (correction).** When the iCloud Drive\n  carrier bookmark could not be built, AirBeep now falls back to the app's own\n  container as the carrier. Reading the tone files can still fail when iCloud\n  Drive is off, so iCloud Drive still needs to be on; the hints removed in\n  this version are restored in v3.0.8.\n\n### English / Removed\n- The iCloud Drive hints on the home screen and in the notes below the\n  switches (restored in v3.0.8).\n\n---\n\n### 中文 / 新增\n- **签名提醒。** 当签名的证书 application-identifier 与软件 bundle identifier\n  不一致时，启动后会弹窗提示可能无法使用。\n\n### 中文 / 修复\n- **iCloud 云盘 carrier 回退（更正）。** iCloud 云盘的 carrier 书签建不出来时，\n  AirBeep 现在会回退到 App 自己的容器作为 carrier；但未开启 iCloud 云盘时\n  读取提示音文件仍可能失败，所以仍需开启 iCloud 云盘，本版移除的提示\n  已在 v3.0.8 恢复。\n\n### 中文 / 移除\n- 首页和开关下方关于 iCloud 云盘的提示（已在 v3.0.8 恢复）。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987
+        },
+        {
+          "version": "3.0.6",
+          "buildNumber": "3.0.6",
+          "date": "2026-12-14T01:34:10Z",
+          "localizedDescription": "### English / Changed\n- **System requirement raised to iOS/iPadOS 26.0.** Supported range is now\n  iOS/iPadOS 26.0–27.3 RC; later versions are untested but not blocked.\n  Versions below 26.0 cannot install or run the app. The hotd0g\n  vulnerability cannot access `/private/var/mobile/Library` on iOS 18;\n  on iOS 18.1–18.7, use the old airlift-based\n  [v2.5.2](https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2) instead.\n\n---\n\n### 中文 / 变更\n- **系统要求提高到 iOS/iPadOS 26.0。** 支持范围改为\n  iOS/iPadOS 26.0–27.3 RC，之后的版本未经测试但不拦截。\n  低于 26.0 的版本无法安装或运行。hotd0g 漏洞在 iOS 18 上不支持\n  访问 `/private/var/mobile/Library`；iOS 18.1–18.7 推荐使用旧漏洞\n  airlift 的 [v2.5.2](https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2)。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
+          "size": 255855
+        }
+      ]
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass888",
+      "subtitle": "自定义 CarPlay 壁纸（hotd0g）",
+      "localizedDescription": "CarCanvas 用你自己的照片替换 CarPlay 壁纸，支持原始缓存备份与恢复。基于 hotd0g，支持 iOS 16.0–27.3 RC（之后的版本不拦截）。",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/CarCanvas/main/CarCanvas/Assets.xcassets/AppIcon.appiconset/icon-light.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "3.0.4",
+      "versionDate": "2026-12-20T06:20:23Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+      "size": 890438,
+      "versions": [
+        {
+          "version": "3.0.4",
+          "buildNumber": "3.0.4",
+          "date": "2026-12-20T06:20:23Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+          "size": 890438
+        },
+        {
+          "version": "3.0.3",
+          "buildNumber": "3.0.3",
+          "date": "2026-12-16T08:42:45Z",
+          "localizedDescription": "### 简体中文\n\n#### 修复\n- **iOS 16 无法打开（#3）。** 构建目标误设为 iOS 26，导致低版本系统闪退；已改回 iOS 16.0 编译。\n\n#### 变更\n- **README 教程与已知限制更新。** 教程对齐锁定缓存、备份页与替换按钮；删掉已不存在的「最多 6 个缓存」限制。\n\n### English\n\n#### Fixed\n- **Would not open on iOS 16 (#3).** The build target was mistakenly set to iOS 26, crashing on older systems; it now builds for iOS 16.0.\n\n#### Changed\n- **README tutorial and limitations updated.** The guide now matches cache locking, the Backups tab and the Replace button; the obsolete six-wallpaper cache limit is gone.\n\n### 日本語\n\n#### 修正\n- **iOS 16 で起動しない問題（#3）。** ビルドターゲットが誤って iOS 26 になっており、旧システムでクラッシュしていました。iOS 16.0 向けビルドに戻しました。\n\n#### 変更\n- **README のチュートリアルと既知の制限を更新。** ロック、バックアップタブ、置き換えボタンに合わせ、存在しない「キャッシュ最大6枚」の制限を削除しました。",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.3/CarCanvas-v3.0.3-unsigned.ipa",
+          "size": 871922
+        },
+        {
+          "version": "3.0.2",
+          "buildNumber": "3.0.2",
+          "date": "2026-12-14T02:27:01Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **沙盒 Token（blobswap）。** 设置里可从剪贴板粘贴并激活 YangJiiii/blobswap（hotd0g 激活助手）的沙盒 Token，激活一次后用任意 Bundle ID 都能运行，无需与签名证书绑定的精确 App ID；可查看当前生效的 Token 路径，也可清除已导入的 Token。入口在设置指南下方。\n\n#### 修复\n- **清除缓存回滚时恢复锁定标记。** 清除失败回滚后，壁纸的锁定状态不再丢失。\n\n#### 变更\n- **致谢增加 YangJiiii / blobswap。**\n\n### English\n\n#### Added\n- **Sandbox Token (blobswap).** Paste and activate a sandbox token from YangJiiii/blobswap (the hotd0g activation helper) in Settings. Activate once and CarCanvas runs with any Bundle ID, no longer tied to the exact App ID in your signing certificate. View the active token paths or clear imported tokens. The entry sits under the guide in Settings.\n\n#### Fixed\n- **Lock flags restored when a cache clear rolls back.** If clearing fails and rolls back, wallpapers no longer lose their locked state.\n\n#### Changed\n- **Credits now include YangJiiii / blobswap.**\n\n### 日本語\n\n#### 追加\n- **サンドボックス Token（blobswap）。** 設定で YangJiiii/blobswap（hotd0g 有効化ヘルパー）のサンドボックス Token をクリップボードから貼り付けて有効化できます。一度有効化すれば、署名証明書に紐づく正確な App ID でなくても、任意の Bundle ID で動作します。有効な Token のパス確認や、インポート済み Token の削除もできます。入口は設定のガイドの下です。\n\n#### 修正\n- **キャッシュクリアのロールバック時にロック状態を復元。** クリアに失敗してロールバックしても、壁紙のロック状態が失われなくなりました。\n\n#### 変更\n- **謝辞に YangJiiii / blobswap を追加。**",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.2/CarCanvas-v3.0.2-unsigned.ipa",
+          "size": 864792
+        }
+      ]
+    },
+    {
+      "name": "AirCard Next",
+      "bundleIdentifier": "org.aircards.next",
+      "developerName": "aircards-org",
+      "subtitle": "Apple Wallet 卡面替换（hotd0g）",
+      "localizedDescription": "AirCard Next 替换 Apple Wallet 卡片外观：内置 aircards.org 社区卡面库，可扫描钱包卡片并替换卡面、自动备份原始卡面并一键恢复。支持 iOS 16.0–27.3，卡面替换基于 hotd0g。",
+      "iconURL": "https://raw.githubusercontent.com/aircards-org/AirCard-Next/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#BF5AF2",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.2.9",
+      "versionDate": "2026-12-21T03:47:12Z",
+      "versionDescription": "## AirCard Next v0.2.9\n\nAirCard Next iOS release. Requires iOS 16 or later.\nCommunity tab embeds aircards.org; tools are based on the open-source\nFacet app (GPL-3.0, see NOTICE.md in the source archive).\n\n### Downloads\n\n- `AirCardNext-v0.2.9.ipa`: unsigned IPA built in Release configuration; sign it yourself before installing.\n- `AirCardNext-src-v0.2.9.tar.gz`: source archive corresponding to this release.\n- `sha256sums.txt`: SHA-256 checksums for the IPA and source archive.\n\n### GPL open source notice\n\nThis project is released under the GPL. The corresponding source code is provided with this release, including project configuration and build scripts.\n\nYou may obtain, modify and redistribute the source code under the terms of the GPL. See the license file in the source archive for details.\n\nSource version: [v0.2.9](https://github.com/aircards-org/AirCard-Next/tree/v0.2.9)",
+      "downloadURL": "https://github.com/aircards-org/AirCard-Next/releases/download/v0.2.9/AirCardNext-v0.2.9.ipa",
+      "size": 2941086,
+      "versions": [
+        {
+          "version": "0.2.9",
+          "buildNumber": "0.2.9",
+          "date": "2026-12-21T03:47:12Z",
+          "localizedDescription": "## AirCard Next v0.2.9\n\nAirCard Next iOS release. Requires iOS 16 or later.\nCommunity tab embeds aircards.org; tools are based on the open-source\nFacet app (GPL-3.0, see NOTICE.md in the source archive).\n\n### Downloads\n\n- `AirCardNext-v0.2.9.ipa`: unsigned IPA built in Release configuration; sign it yourself before installing.\n- `AirCardNext-src-v0.2.9.tar.gz`: source archive corresponding to this release.\n- `sha256sums.txt`: SHA-256 checksums for the IPA and source archive.\n\n### GPL open source notice\n\nThis project is released under the GPL. The corresponding source code is provided with this release, including project configuration and build scripts.\n\nYou may obtain, modify and redistribute the source code under the terms of the GPL. See the license file in the source archive for details.\n\nSource version: [v0.2.9](https://github.com/aircards-org/AirCard-Next/tree/v0.2.9)",
+          "downloadURL": "https://github.com/aircards-org/AirCard-Next/releases/download/v0.2.9/AirCardNext-v0.2.9.ipa",
+          "size": 2941086
+        },
+        {
+          "version": "0.2.8",
+          "buildNumber": "0.2.8",
+          "date": "2026-12-20T15:14:20Z",
+          "localizedDescription": "## AirCard Next v0.2.8\n\nAirCard Next iOS release. Requires iOS 16 or later.\nCommunity tab embeds aircards.org; tools are based on the open-source\nFacet app (GPL-3.0, see NOTICE.md in the source archive).\n\n### Downloads\n\n- `AirCardNext-v0.2.8.ipa`: unsigned IPA built in Release configuration; sign it yourself before installing.\n- `AirCardNext-src-v0.2.8.tar.gz`: source archive corresponding to this release.\n- `sha256sums.txt`: SHA-256 checksums for the IPA and source archive.\n\n### GPL open source notice\n\nThis project is released under the GPL. The corresponding source code is provided with this release, including project configuration and build scripts.\n\nYou may obtain, modify and redistribute the source code under the terms of the GPL. See the license file in the source archive for details.\n\nSource version: [v0.2.8](https://github.com/aircards-org/AirCard-Next/tree/v0.2.8)",
+          "downloadURL": "https://github.com/aircards-org/AirCard-Next/releases/download/v0.2.8/AirCardNext-v0.2.8.ipa",
+          "size": 2924971
+        },
+        {
+          "version": "0.2.7",
+          "buildNumber": "0.2.7",
+          "date": "2026-12-19T09:40:47Z",
+          "localizedDescription": "## AirCard Next v0.2.7\n\nAirCard Next iOS release. Requires iOS 16 or later.\nCommunity tab embeds aircards.org; tools are based on the open-source\nFacet app (GPL-3.0, see NOTICE.md in the source archive).\n\n### Downloads\n\n- `AirCardNext-v0.2.7.ipa`: unsigned IPA built in Release configuration; sign it yourself before installing.\n- `AirCardNext-src-v0.2.7.tar.gz`: source archive corresponding to this release.\n- `sha256sums.txt`: SHA-256 checksums for the IPA and source archive.\n\n### GPL open source notice\n\nThis project is released under the GPL. The corresponding source code is provided with this release, including project configuration and build scripts.\n\nYou may obtain, modify and redistribute the source code under the terms of the GPL. See the license file in the source archive for details.\n\nSource version: [v0.2.7](https://github.com/aircards-org/AirCard-Next/tree/v0.2.7)",
+          "downloadURL": "https://github.com/aircards-org/AirCard-Next/releases/download/v0.2.7/AirCardNext-v0.2.7.ipa",
+          "size": 2918111
+        }
+      ]
+    },
+    {
+      "name": "Swiss Knife",
+      "bundleIdentifier": "com.swissknife",
+      "developerName": "werpon2k16",
+      "subtitle": "多漏洞 iOS 定制与 tweak 工具箱",
+      "localizedDescription": "Swiss Knife 是模块化的多漏洞 iOS 定制与 tweak 工具箱（iOS 15.0–27.3）：系统字体覆盖、图标主题、密码按键样式、.tendies 壁纸包部署、分辨率编辑、全盘诊断等；统一接入 hotd0g / worse_query / Airlift 等引擎。当前最新 Release 为 beta 版，首次安装请先看 README。",
+      "iconURL": "https://raw.githubusercontent.com/werpon2k16/swiss-knife/main/Swiss%20Knife/Resources/Assets.xcassets/AppIcon.appiconset/knifikblack.png",
+      "tintColor": "#FF453A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "beta-17",
+      "versionDate": "2026-12-21T00:47:22Z",
+      "versionDescription": "## 🧪 Community Beta Build\n\nThis **pre-release** was built automatically from `main` plus verified community contributions. It is **not** the latest stable release.\n\n## What changed since v1.2\n\n**49 files changed, 37031 insertions(+), 282 deletions(-)**\n\n- Font patch: restore safe respring + detailed hotd0g diagnostics (`40ed979`)\n- Font patch: hotd0g system font + full name rebuild (`e326db9`)\n- Font patch: hotd0g system font + full name rebuild (`488f9dd`)\n- Font patch: hotd0g system font + full name rebuild (`59ae052`)\n- Beta workflow: per-contribution compile verification, changelog and pass/fail notes (`0e767a6`)\n- Beta workflow: auto-merge forks with new commits, dedupe with PRs, skip unchanged rebuilds (`4b97abd`)\n- Beta workflow: skip runs while another Build IPA is active (`cde68cf`)\n- Use workflow_run for beta builds (pull_request_target unavailable); rebuild beta when PRs close (`216688e`)\n- Test pull_request_target trigger (`06a9636`)\n- Add automatic combined beta pre-release workflow and contribution tutorial (`d68ed1e`)\n- Update GitHub Actions to Node 24 versions (`d7cb292`)\n- Work around Xcode 26.6 Swift compiler crash in haptic holder (`fbcf86d`)\n- Open project for community contributions: CI builds, PR/issue templates, contributing guide (`4bd52ed`)\n- Разрешение: защита от чёрного экрана, аварийный откат и расширенные логи эксплойтов (`0af9136`)\n- Credits: исправлен GitHub-ник ghstlilyy (`ef8a3b1`)\n- Разрешение: безопасная запись plist без падений системных служб (`94aab58`)\n- Разрешение: предупреждение о рисках и отмена применения за 10 секунд (`5ec48ae`)\n- UI: экран Credits и предупреждение перед действиями с разрешением (`5db4faa`)\n- Добавлена настройка изображения карт «Кошелька» для hotd0g (`64e84dd`)\n\n[Compare v1.2...beta](https://github.com/werpon2k16/swiss-knife/compare/v1.2...beta)\n\n## ✅ Included in this beta\n\n- @wbvj97phmj-ops — wbvj97phmj-ops/swiss-knife (main, 4 new commit(s))\n- @ghstlilyy — ghstlilyy/swiss-knife (main, 7 new commit(s))\n\n## ❌ Did not compile (excluded)\n\n_None — every contribution compiled successfully._\n\n## ⚠️ Skipped (merge conflicts / fetch errors)\n\n_None._\n\n> ⚠️ Beta builds contain untrusted, automatically combined community changes. Test on a spare device and report issues.\n> The stable release keeps the **Latest** badge on the [Releases page](https://github.com/werpon2k16/swiss-knife/releases).",
+      "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/beta-17/SwissKnife-beta.ipa",
+      "size": 48244530,
+      "versions": [
+        {
+          "version": "beta-17",
+          "buildNumber": "beta-17",
+          "date": "2026-12-21T00:47:22Z",
+          "localizedDescription": "## 🧪 Community Beta Build\n\nThis **pre-release** was built automatically from `main` plus verified community contributions. It is **not** the latest stable release.\n\n## What changed since v1.2\n\n**49 files changed, 37031 insertions(+), 282 deletions(-)**\n\n- Font patch: restore safe respring + detailed hotd0g diagnostics (`40ed979`)\n- Font patch: hotd0g system font + full name rebuild (`e326db9`)\n- Font patch: hotd0g system font + full name rebuild (`488f9dd`)\n- Font patch: hotd0g system font + full name rebuild (`59ae052`)\n- Beta workflow: per-contribution compile verification, changelog and pass/fail notes (`0e767a6`)\n- Beta workflow: auto-merge forks with new commits, dedupe with PRs, skip unchanged rebuilds (`4b97abd`)\n- Beta workflow: skip runs while another Build IPA is active (`cde68cf`)\n- Use workflow_run for beta builds (pull_request_target unavailable); rebuild beta when PRs close (`216688e`)\n- Test pull_request_target trigger (`06a9636`)\n- Add automatic combined beta pre-release workflow and contribution tutorial (`d68ed1e`)\n- Update GitHub Actions to Node 24 versions (`d7cb292`)\n- Work around Xcode 26.6 Swift compiler crash in haptic holder (`fbcf86d`)\n- Open project for community contributions: CI builds, PR/issue templates, contributing guide (`4bd52ed`)\n- Разрешение: защита от чёрного экрана, аварийный откат и расширенные логи эксплойтов (`0af9136`)\n- Credits: исправлен GitHub-ник ghstlilyy (`ef8a3b1`)\n- Разрешение: безопасная запись plist без падений системных служб (`94aab58`)\n- Разрешение: предупреждение о рисках и отмена применения за 10 секунд (`5ec48ae`)\n- UI: экран Credits и предупреждение перед действиями с разрешением (`5db4faa`)\n- Добавлена настройка изображения карт «Кошелька» для hotd0g (`64e84dd`)\n\n[Compare v1.2...beta](https://github.com/werpon2k16/swiss-knife/compare/v1.2...beta)\n\n## ✅ Included in this beta\n\n- @wbvj97phmj-ops — wbvj97phmj-ops/swiss-knife (main, 4 new commit(s))\n- @ghstlilyy — ghstlilyy/swiss-knife (main, 7 new commit(s))\n\n## ❌ Did not compile (excluded)\n\n_None — every contribution compiled successfully._\n\n## ⚠️ Skipped (merge conflicts / fetch errors)\n\n_None._\n\n> ⚠️ Beta builds contain untrusted, automatically combined community changes. Test on a spare device and report issues.\n> The stable release keeps the **Latest** badge on the [Releases page](https://github.com/werpon2k16/swiss-knife/releases).",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/beta-17/SwissKnife-beta.ipa",
+          "size": 48244530
+        },
+        {
+          "version": "1.2",
+          "buildNumber": "1.2",
+          "date": "2026-12-18T11:30:57Z",
+          "localizedDescription": "## Swiss Knife v1.2\n\n### What's new\n- **Screen resolution overhaul**\n  - **Multiple applies without rebooting**: custom resolution is written directly to `com.apple.iokit.IOMobileGraphicsFamily.plist` in Preferences and applied immediately via cache flush + display stack restart — no device reboot required between changes.\n  - **Instant restore**: a native resolution backup plist is prepared automatically, so «Восстановить оригинал системы» returns to the device's stock resolution right away.\n  - **Custom resolution in Jailbreak/Root mode**: new «Кастомное разрешение» section powered by ResSet16-style plist writes and daemon restart (no hotd0g required). The reset warning is hidden in jailbreak mode.\n  - **Flat preset picker**: all display resolutions in a single list sorted from smallest to largest, with search.\n  - **Polished UI**: passcode-style apply/restore rows, smooth progress bar fill to 100% on completion, removed extra toolbar buttons and aspect-ratio notices.\n  - **Warning footer**: warns about possible black screen / device restore when changing resolution on non-jailbreak setups.\n- **Per-exploit supported iOS versions**\n  - Status badge now shows only the selected exploit's own supported iOS range (matching the project compatibility table).\n- **Documentation**\n  - README credits added for [Jond-ie/ResSet27](https://github.com/Jond-ie/ResSet27) and [sourcelocation/ResSet16](https://github.com/sourcelocation/ResSet16).\n- Project version bumped to **1.2** (build 3).\n\n### Supported iOS\niOS 15.0 – 27.3\n\nInstall the IPA via your preferred sideloading tool.",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.2/SwissKnife.ipa",
+          "size": 47674697
+        },
+        {
+          "version": "1.1",
+          "buildNumber": "1.1",
+          "date": "2026-12-17T16:59:11Z",
+          "localizedDescription": "## Swiss Knife v1.1\n\n### What's new\n- New **Screen Resolution settings** feature for the hotd0g engine (PR #1 by @ghstlilyy):\n  - Display presets catalogue (Displays.json)\n  - Manual width/height input and offset steppers\n  - Localized across all 84 locales\n- Project version bumped to 1.1 (build 2)\n- Build fix: third-party LICENSE files excluded from app bundle resources\n\n### Supported iOS\niOS 15.0 – 27.3\n\nInstall the IPA via your preferred sideloading tool.",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.1/SwissKnife.ipa",
+          "size": 47556616
+        }
+      ]
+    },
+    {
+      "name": "Fila",
+      "bundleIdentifier": "wiki.qaq.fila",
+      "developerName": "LinkPass888",
+      "subtitle": "iOS 18+ 文件管理器（hotd0g / worse_query）",
+      "localizedDescription": "Fila 是 iOS 18+ 的文件管理器，可浏览、整理和编辑 iPhone/iPad 上的文件。访问链默认 worse_query 优先、失败回退 hotd0g（可切换为 hotd0g 优先或仅 worse_query），也支持导入 blobswap helper 的 token。侧载时需为 Fila 及其 Files / Save 扩展配置同一 App Group。",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/Fila/main/Documentation/Site/icon.png",
+      "tintColor": "#30D158",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.9.0",
+      "versionDate": "2026-12-18T20:43:18Z",
+      "versionDescription": "Fila 0.9.0 面向侧载使用。\n\n- 侧载版新增沙盒逃逸设置，三种方式可自动回退，首次启动默认进入应用数据目录。\n- 应用数据、守护进程、插件与应用组容器显示 bundle id 和应用名，搜索可按 bundle id 查找；系统软件显示真实图标，第三方软件显示通用图标。\n- 位置新增应用组、系统数据和系统组。\n- 废纸篓改到应用自己的数据目录，卸载 Fila 会连同删除废纸篓内容。\n- 发布包只提供侧载 IPA，SHA-256 校验和在 `SHA256SUMS`。\n\n---\n\nFila 0.9.0 is built for sideloading.\n\n- The sideloaded build adds sandbox escape settings with three methods and automatic fallback, and opens App Data on first launch.\n- App, daemon, plugin, and app-group containers show their bundle identifier and name, and search matches bundle identifiers. System apps show their real icons; third-party apps show the generic icon.\n- Places gain App Group, System Data, and System Group.\n- The trash now lives in the app's own data container; uninstalling Fila deletes its contents too.\n- The release ships the sideload IPA only, with SHA-256 sums in `SHA256SUMS`.",
+      "downloadURL": "https://github.com/LinkPass888/Fila/releases/download/v0.9.0/Fila_0.9.0.ipa",
+      "size": 21014918,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildNumber": "0.9.0",
+          "date": "2026-12-18T20:43:18Z",
+          "localizedDescription": "Fila 0.9.0 面向侧载使用。\n\n- 侧载版新增沙盒逃逸设置，三种方式可自动回退，首次启动默认进入应用数据目录。\n- 应用数据、守护进程、插件与应用组容器显示 bundle id 和应用名，搜索可按 bundle id 查找；系统软件显示真实图标，第三方软件显示通用图标。\n- 位置新增应用组、系统数据和系统组。\n- 废纸篓改到应用自己的数据目录，卸载 Fila 会连同删除废纸篓内容。\n- 发布包只提供侧载 IPA，SHA-256 校验和在 `SHA256SUMS`。\n\n---\n\nFila 0.9.0 is built for sideloading.\n\n- The sideloaded build adds sandbox escape settings with three methods and automatic fallback, and opens App Data on first launch.\n- App, daemon, plugin, and app-group containers show their bundle identifier and name, and search matches bundle identifiers. System apps show their real icons; third-party apps show the generic icon.\n- Places gain App Group, System Data, and System Group.\n- The trash now lives in the app's own data container; uninstalling Fila deletes its contents too.\n- The release ships the sideload IPA only, with SHA-256 sums in `SHA256SUMS`.",
+          "downloadURL": "https://github.com/LinkPass888/Fila/releases/download/v0.9.0/Fila_0.9.0.ipa",
+          "size": 21014918
+        }
+      ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "沙盒越权检测 · 侧载 IPA 审查",
+      "localizedDescription": "WQGuard 是面向 iOS 26.2+ / iOS 27.x 的零依赖、100% 只读开源沙盒越权检测、侧载 IPA 审查（Mach-O 静态二进制审计）与固件 CVE 防护工具。",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/WQGuard/main/WQGuard/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#00C7A5",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.3.7",
+      "versionDate": "2026-12-14T06:27:38Z",
+      "versionDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.apple.classroom`, `com.apple.schoolwork.ClassKitApp`, `com.apple.business-essentials`, `com.apple.ios.configurator`, `com.apple.iCloudDriveApp`) to `InstalledAppRegistryScanner.canonicalRemovableAppleStockBundleIds` and `CSStore2Parser.builtInChineseNames`.\n- **Anti-Spoofing Hardening in `InstalledAppRegistryScanner.isAppleSystemOrFirstPartyApp`**:\n  - Moved third-party App Group, sideload-infrastructure, wallet/messenger impersonation, bare `*` keychain wildcard, and explicit non-Apple/wildcard `application-identifier` checks ahead of early Apple signer (`Apple iPhone OS Application Signing` / `Software Signing`) and non-`com.apple.` first-party checks.\n  - Required any unlisted explicit `Entitlements[\"com.apple.developer.team-identifier\"]` on staged canonical removable stock bundles to carry a matching dot-qualified `<TEAM>.com.apple.<BundleID>` identifier even when `no-sandbox` is absent — ensuring personal/enterprise/ad-hoc/TrollStore `com.apple.MobileStore` imitations continue to trigger `HIGH_RISK`.\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,022 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.7.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.7.ipa`** (`2,790,172` bytes / `2.7M`)\n  - **SHA-256**: `6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.7.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 28`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.7`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.7`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.7`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.7`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.7`)",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+      "size": 2790172,
+      "versions": [
+        {
+          "version": "1.3.7",
+          "buildNumber": "1.3.7",
+          "date": "2026-12-14T06:27:38Z",
+          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.apple.classroom`, `com.apple.schoolwork.ClassKitApp`, `com.apple.business-essentials`, `com.apple.ios.configurator`, `com.apple.iCloudDriveApp`) to `InstalledAppRegistryScanner.canonicalRemovableAppleStockBundleIds` and `CSStore2Parser.builtInChineseNames`.\n- **Anti-Spoofing Hardening in `InstalledAppRegistryScanner.isAppleSystemOrFirstPartyApp`**:\n  - Moved third-party App Group, sideload-infrastructure, wallet/messenger impersonation, bare `*` keychain wildcard, and explicit non-Apple/wildcard `application-identifier` checks ahead of early Apple signer (`Apple iPhone OS Application Signing` / `Software Signing`) and non-`com.apple.` first-party checks.\n  - Required any unlisted explicit `Entitlements[\"com.apple.developer.team-identifier\"]` on staged canonical removable stock bundles to carry a matching dot-qualified `<TEAM>.com.apple.<BundleID>` identifier even when `no-sandbox` is absent — ensuring personal/enterprise/ad-hoc/TrollStore `com.apple.MobileStore` imitations continue to trigger `HIGH_RISK`.\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,022 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.7.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.7.ipa`** (`2,790,172` bytes / `2.7M`)\n  - **SHA-256**: `6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.7.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 28`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.7`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.7`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.7`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.7`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.7`)",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172
+        },
+        {
+          "version": "1.3.6",
+          "buildNumber": "1.3.6",
+          "date": "2026-11-20T07:45:40Z",
+          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex` / orphan local header isolation (`isOrphanLocalEntry`)**: Superseded or unreferenced `0x04034b50` local headers in archive gaps are isolated from the primary bundle lookup, `hasArchiveMobileProvision`, and Pass 1/Pass 2 scans, yet any unreferenced Mach-O or `.dylib` payloads remain audited in **Pass 2b** and flag `Unreferenced ZIP Local Header` seal tampering on otherwise Apple-signed packages.\n- **iOS `/var` vs `/private/var` Zip Slip false-positive elimination**: Lexical path standardization (`lexicalStandardizedPath`, introduced in `v1.3.4+` and verified end-to-end in `v1.3.6`) prevents iOS sandbox `/private/var` symlink differences from triggering false Zip Slip errors on valid entries (e.g., `Payload/Stremio.app/de.lproj/`).\n\n#### 2. Strict Concurrency Cleanup in `MachOParser`\n- Eliminated the remaining `#SendableClosureCaptures` warnings in `Sources/WQGuardCore/MachO/MachOParser.swift` by capturing immutable chunk slices (`immutableChunks`) and collecting parallel scan outputs through an `@unchecked Sendable` result box (`ChunkResultsBox`).\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,020 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.6.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.6.ipa`** (`2,788,591` bytes / `2.7M`)\n  - **SHA-256**: `1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.6.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 27`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.6`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.6`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.6`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.6`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.6`)",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591
+        },
+        {
+          "version": "1.3.5",
+          "buildNumber": "1.3.5",
+          "date": "2026-11-20T03:34:18Z",
+          "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `ContainerScanner` / `LockdownInstProxyClient`）**：\n  * 完善跨页边界符号扫描、`LC_DYLD_CHAINED_FIXUPS` / `LC_DYLD_INFO_ONLY` 动态导入还原、多段 `LC_ENCRYPTION_INFO_64` 与自定义 RX 段 `svc #0x80` 精确识别；加固 ZIP64 伪造长度流式解压上限、容器非递归 `O_RDONLY | O_NOFOLLOW` 符号链接取证以及 `lockdownd` 环回套接字超时与并发安全。\n* **iOS 26 / 27 真机系统应用零误报精细校准（`InstalledAppRegistryScanner` / `WhitelistEngine`）**：\n  * 完整适配真机 `installation_proxy` 返回未公开内部 Apple `TeamIdentifier`、`/private/preboot/<BootHash>/...` 动态挂载路径、系统预装应用合法私有权限、内部服务容器组（如 `HomePod 设置` 的 `group.homedevicesetup.diagnostics`）以及无 `com.apple.` 前缀裸可执行名 `application-identifier`（如 `/Applications/SESUIServiceApp.app`），同时收紧自定义白名单对受保护钱包 / 社交 / 系统容器组的防抢占限制。\n* **五大代理客户端防 Brotli 溢出护盾加固（`SurgeBrotliShieldHelper` / `brotli-guard.js`）**：\n  * 同步升级至 `#!version=1.3.5`，加固多编码链、异常分隔符及大小写混合 `Content-Encoding: br` 响应头零解压 `HTTP 403` 熔断，完整保留 16 项核心证书锁定排除规则。\n* **全量验证**：\n  * `swift test --disable-sandbox -Xswiftc -strict-concurrency=complete`：50 个 XCTest 测试套件、**1,019/1,019** 项自动化测试全部通过（0 失败），完成 Release `wqguard-cli` 与 `WQGuard_v1.3.5.ipa`（`KNOWN_TOOL`）严格自审及物理 iPhone 真机零误报验证。\n\n---\n\n### English Release Notes\n\n* **Full-Stack Cryptographic Signature & Dual-Slot Entitlement Hardening (`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`)**:\n  * Upgraded CMS PKCS#7 chain validity window, leaf extension (EKU / BasicConstraints), and signed-attribute binding checks; strengthened `CodeResources` sealing and multi-slice Mach-O consistency checks to block XML/DER slot shadowing, offline TestFlight spoofing, and nested `.appex` / `.xpc` / versioned `.framework` escalation pivots.\n* **Mach-O / ZIP64 / Container Forensics Anti-Evasion & DoS Protection (`MachOParser` / `MachOScanner` / `ContainerScanner` / `LockdownInstProxyClient`)**:\n  * Hardened cross-page symbol scanning, `LC_DYLD_CHAINED_FIXUPS` / `LC_DYLD_INFO_ONLY` stripped-import recovery, multi-segment `LC_ENCRYPTION_INFO_64` intersection, custom RX section `svc #0x80` detection, streaming ZIP64 decompression ceilings, non-recursive `O_RDONLY | O_NOFOLLOW` container symlink tracing, and fail-closed `lockdownd` loopback timeouts and concurrency safety.\n* **Real-Device iOS 26 / 27 System App Zero-False-Positive Calibration (`InstalledAppRegistryScanner` / `WhitelistEngine`)**:\n  * Accurately recognizes real iOS `installation_proxy` records carrying unlisted internal Apple `TeamIdentifier`s, `/private/preboot/<BootHash>/...` dynamic mounts, factory stock entitlements, internal service App Groups (e.g. `group.homedevicesetup.diagnostics` on `HomePod Setup`), and bare single-segment `application-identifier` values (e.g. `/Applications/SESUIServiceApp.app`), while enforcing strict custom-whitelist blocking against protected wallet, messenger, and Apple system App Groups.\n* **5-Client Brotli Overflow Shield Hardening (`SurgeBrotliShieldHelper` / `brotli-guard.js`)**:\n  * Synchronized to `#!version=1.3.5` across all five proxy formats with hardened multi-coding, delimiter, and mixed-case `Content-Encoding: br` header zero-decompression `HTTP 403` protection and full preservation of all 16 SSL-pinning exclusions.\n* **Verification**:\n  * `swift test --disable-sandbox -Xswiftc -strict-concurrency=complete`: 50 XCTest suites, **1,019/1,019** tests passing (`0` failures), plus Release `wqguard-cli` & `WQGuard_v1.3.5.ipa` (`KNOWN_TOOL`) self-audit and physical iPhone verification.\n\n---\n\n### Release Assets / 发布附件\n\n* `WQGuard_v1.3.5.ipa` — Unsigned ad-hoc IPA (`v1.3.5`, Build 26) for iOS 16+ / 17+ / 18+ / 26+ / 27+ (`SHA-256: 99afedb15cacb36d133cd86c487834d3ebdcb2be9e18dd76b542b811b010342b`)\n* `WQGuard-Brotli-Shield.sgmodule` — Surge\n* `WQGuard-Brotli-Shield.module` — Shadowrocket\n* `WQGuard-Brotli-Shield.conf` — Quantumult X\n* `WQGuard-Brotli-Shield.plugin` — Loon\n* `WQGuard-Brotli-Shield.stoverride` — Stash",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
+          "size": 2773064
+        }
+      ]
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "App 数据备份与缓存清理（worse_query 版）",
+      "localizedDescription": "WQManager 是面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具（worse_query 版；同作者的 HDManager 为 hotd0g 版）。可把某个 App 的数据目录打包成可校验备份并写回原 App，也能只清理所选 App 的 Library/Caches 与 tmp；所有数据都在本机处理。",
+      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#242529",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
+      "versionDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
+      "versions": [
+        {
+          "version": "0.7.1",
+          "buildNumber": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248
+        },
+        {
+          "version": "0.7.0",
+          "buildNumber": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436
+        },
+        {
+          "version": "0.6.2",
+          "buildNumber": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838
+        }
+      ]
+    },
+    {
+      "name": "WQToolkit",
+      "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
+      "developerName": "MchinaMd57764",
+      "subtitle": "自有容器文件浏览器与维护面板",
+      "localizedDescription": "WQToolkit 是构建在 App Group 容器查询原语上的 iOS 工具箱（需 iOS 27+ 与一个自己的 App Group）：浏览、复制、移动、重命名、删除、压缩与分享自己 App 的 Data 容器和 App Group 容器；含文件浏览器、缓存扫描、设备信息、MobileGestalt 缓存面板与数据透镜。",
+      "iconURL": "https://raw.githubusercontent.com/MchinaMd57764/WQToolkit/main/worse_query/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#6090D0",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.0",
+      "versionDate": "2026-11-11T22:59:56Z",
+      "versionDescription": "iOS 27 only. Unsigned build - it contains no signing material, no profile and no team ID.\n\n**Assets**\n- `WQToolkit-unsigned.ipa` - 4.6 MB. Re-sign it with your own developer identity and an App Group entitlement before installing.\n- `WQToolkit_source.tar.gz` - source snapshot (Xcode project included).\n\nNo jailbreak, no Mac at runtime. The app only reaches its own containers and its own App Groups; cross-app access is out of scope.\n\nTested on iPhone 15 Pro Max, iOS 27.3.",
+      "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+      "size": 4819436,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildNumber": "1.0",
+          "date": "2026-11-11T22:59:56Z",
+          "localizedDescription": "iOS 27 only. Unsigned build - it contains no signing material, no profile and no team ID.\n\n**Assets**\n- `WQToolkit-unsigned.ipa` - 4.6 MB. Re-sign it with your own developer identity and an App Group entitlement before installing.\n- `WQToolkit_source.tar.gz` - source snapshot (Xcode project included).\n\nNo jailbreak, no Mac at runtime. The app only reaches its own containers and its own App Groups; cross-app access is out of scope.\n\nTested on iPhone 15 Pro Max, iOS 27.3.",
+          "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+          "size": 4819436
+        }
+      ]
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "国行 Apple 智能 / eSIM / MobileGestalt 工具箱",
+      "localizedDescription": "Erosion-CN 是基于 worse_query 的 iOS/iPadOS 系统配置与 MobileGestalt 研究工具箱（国行 Apple 智能、eSIM 等，中英双语、防白苹果安全加固）。完整支持 iOS 27.0–27.2.1 与 27.3 beta 1，26.x 部分支持；需至少一个 App Group。注意 Apple 已在 27.3 beta 2 起封堵 worse_query，建议停留在 27.2.1 并关闭自动更新。",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "tintColor": "#D07030",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.0.11",
+      "versionDate": "2026-12-16T03:08:01Z",
+      "versionDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "size": 7104594,
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildNumber": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed Verbose Section Footers & Internal Key Subtitles / 移除长段原理脚注与内部键名副标题**：Cleaned up multi-line technical essays and internal symbol/flag names across Home, Tweaks, Settings, MobileGestalt, Lock-Screen Config, Splash Ad Blocker, Cache Cleaner, and Diagnostics views; detailed notes remain accessible on demand via each item's `(i)` info popup.\n   - **Removed `[Beta]` Prefix Clutter & Redundant Healthy-State Rows / 去除常驻测试标签与无异常占位行**：Stripped repetitive `[测试特性]` / `[测试]` prefixes across feature lists, and collapsed healthy dynamic-offset rows and permanently guarded high-risk experimental toggles from the main list by default (auto-surfacing on conflicts or when *Show Hidden Tweaks* is enabled; full offset calibration report moved to *Gestalt Settings → View Dynamic Cache Offsets*), while preserving 100% of hardware guardrails and bilingual EN/ZH support.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.11_Bilingual.ipa` (`7,104,594` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`9cc5a40ef1ea7752cb54d08cc3ec2109b3c871985d997233ba9e406211e93a6c`",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594
+        },
+        {
+          "version": "1.0.10",
+          "buildNumber": "1.0.10",
+          "date": "2026-12-15T08:44:23Z",
+          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期间的主线程磁盘读取**：Removed synchronous full-file Plist/UTF-8 reads from `FileRow.onAppear`, replacing them with on-demand `128 B` / `4 KB` header prefix checks only when opening or long-pressing an item.\n   - **Progressive Infinite-Scroll Mounting & `O(1)` Multi-Select / 大目录按需分批挂载与 `O(1)` 多选**：Precomputed canonical item `id` and formatted byte strings, added seamless progressive `400`-item page mounting for massive directories (while keeping search and **Select All** scoped to the full directory), and reduced multi-select toggling and selection counts to `O(1)`.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.10_Bilingual.ipa` (`7,106,333` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`18e6a48f83df28460c5fa6b8111f90d596559f0204c9764311abf58bfe00b18c`",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333
+        },
+        {
+          "version": "1.0.9",
+          "buildNumber": "1.0.9",
+          "date": "2026-12-12T13:21:44Z",
+          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180
         }
       ]
     }
