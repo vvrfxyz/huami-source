@@ -9,7 +9,7 @@
 - 下载链接直连各项目官方 GitHub Release，不经二次打包。
 - `apps.json` 由 GitHub Actions 每日自动重新生成（也可在 Actions 页手动 `workflow_dispatch`）；有新版本时自动 commit，LiveContainer 刷新源即可看到。
 
-## 收录 App（25 个）
+## 收录 App（34 个）
 
 ### huami1314 系列
 | App | Bundle ID | 仓库 | 漏洞链 / 说明 |
@@ -43,5 +43,14 @@
 | WQGuard | `com.wqguard.app` | Kianuni/WQGuard | 沙盒越权检测 / IPA 审查（只读） |
 | WQToolkit | `com.zhangfuhao.wqtoolkit` | MchinaMd57764/WQToolkit | App Group 容器查询（需 iOS 27+ / App Group） |
 | Erosion-CN | `com.jbdotparty.Erosion` | Kianuni/Erosion-CN | worse_query（需 App Group，建议停留 ≤ 27.2.1） |
+| 直板也要玻璃 | `com.vct.glassforslabs` | VincentGan260/GlassForSlabs | hotd0g / worse_query |
+| HotCards | `cn.naivetomcat.hotcards` | NaiveTomcat/HotCards | hotd0g |
+| LaunchShield | `com.sociart.launchshield` | soci-art/LaunchShield | hotd0g / worse_query（四通道） |
+| PeakLLM | `com.peakllm.app` | jbjfnb666/PeakLLM | hotd0g / worse_query（端侧 LLM，iOS 27） |
+| Drift | `com.sociart.drift` | soci-art/Drift | hotd0g / worse_query（壁纸包） |
+| WCDuoGlass | `com.example.wcduoglass` | QQ1828848182/WCDuoGlass-Hotd0g | hotd0g（必须 LiveContainer） |
+| RedGlassSwitch | `dev.redglass.switch` | anothermio-pixel/RedGlassSwitch-build-116 | hotd0g / worse_query |
+| 聚合助手 | `com.nailongpocket.probe` | iosjs520/JuheAssistant | hotd0g（无需 App Group） |
+| WorkTweaks | `cc.forcequit.worse-query` | adnan120hz/WorkTweaks | worse_query（MobileGestalt） |
 
 > 这些 App 都会改系统或其他 App 的私有数据，只装 README 明确支持当前 iOS 版本的；装之前请先看各项目 README。

@@ -925,6 +925,352 @@
           "size": 7088180
         }
       ]
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "subtitle": "批量开启微信 / QQ / 小红书等液态玻璃",
+      "localizedDescription": "直板也要玻璃（GlassForSlabs）通过修改目标 App 的本地配置启用应用自带的液态玻璃界面，支持微信、企业微信、QQ、小红书等，可单独或批量开关并支持状态检查与还原。最低 iOS 26.0，依赖 hotd0g / worse_query；会改写其他 App 数据并可能锁定配置文件，操作前请先完全退出目标 App 并备份数据。",
+      "iconURL": "https://raw.githubusercontent.com/VincentGan260/GlassForSlabs/main/Resources/AppLogo.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T07:47:44Z",
+      "versionDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。",
+      "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+      "size": 7873312,
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildNumber": "2.1.1",
+          "date": "2026-12-18T07:47:44Z",
+          "localizedDescription": "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1.1/GlassForSlabs_2.1.1.ipa",
+          "size": 7873312
+        },
+        {
+          "version": "2.1",
+          "buildNumber": "2.1",
+          "date": "2026-12-17T17:05:17Z",
+          "localizedDescription": "## v2.1 更新日志（build 21 · 紧急更新合并发布）\n\n> 本工具以 GPL-3.0-or-later 免费开源发布，**严禁倒卖**、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n### 新增应用\n- 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n### 问题修复\n- 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone / iPad / iPod），不锁死具体机型。\n- 修复重签后启动白屏 / 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n- 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n### 新增功能\n- 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 / 导入 `.zbbackup` 备份包，卸载重装后也能找回备份。\n- 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。\n- 新增「关于」页软件信息卡片、GitHub 仓库入口与作者酷安主页入口；常见问题与自查、安装指南、利用链切换、诊断日志导出。\n- 升级到本版本后首次启动弹出「新功能」卡片，强调严禁倒卖。\n- TikTok 改为只读检查，不再写入配置，可清理旧版本遗留备份。\n- 优化模块架构与构建流程，新增 CI 编译检查。\n\n详细功能及使用说明请参阅 [README](https://github.com/VincentGan260/GlassForSlabs#readme)。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.1/GlassForSlabs_2.1.ipa",
+          "size": 7861500
+        },
+        {
+          "version": "Release",
+          "buildNumber": "Release",
+          "date": "2026-12-16T12:06:54Z",
+          "localizedDescription": "##  v2.0 更新日志\r\n\r\n- 支持 10 款应用的液态玻璃效果。\r\n- 支持批量操作、状态检测与配置还原。\r\n- 小红书提供直板优化版与全局版两种模式。\r\n- TikTok 暂未生效，等待后续修复。\r\n\r\n详细功能及使用说明请参阅 [README](https://github.com/VincentGan260/GlassForSlabs#readme)。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/Release/GlassForSlabs_2.0.ipa",
+          "size": 15285373
+        }
+      ]
+    },
+    {
+      "name": "HotCards",
+      "bundleIdentifier": "cn.naivetomcat.hotcards",
+      "developerName": "NaiveTomcat",
+      "subtitle": "Wallet 卡面 · 密码键盘主题 · 壁纸（hotd0g）",
+      "localizedDescription": "HotCards 在 iPhone 上直接替换 Apple Wallet 卡面、锁屏密码键盘主题和 PosterBoard 壁纸；文件访问来自 hotd0g 沙盒逃逸，不需要配对记录或回环 VPN（功能移植自 AirCard-iOS，把 Airlift 换成了 hotd0g）。支持 iOS 15.0–27.3 RC。",
+      "iconURL": "https://raw.githubusercontent.com/vvrfxyz/huami-source/main/icons/HotCards.png",
+      "tintColor": "#FF453A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.4.0",
+      "versionDate": "2026-12-20T12:18:06Z",
+      "versionDescription": "## 更新\n\n- **修复写入壁纸后 PosterBoard 崩溃**（#7）：iOS 18 及以上不再把同一个壁纸 UUID 写进两个扩展目录。PosterBoard 载入数据存储时遇到重复的 UUID 会在 `+[PFPosterCollection postersByUUID:]` 里崩溃，壁纸选择界面打不开。\n- **新增“移除重复的描述符”**：已经受影响的设备在壁纸标签页点一次即可恢复，现有壁纸保留。\n- **iOS 26 及以上改用配置方式写入**：描述符写入扩展的 `configurations` 目录，补上三个实例配置文件，并在数据存储的 SQLite 数据库里登记为用户壁纸，最后写入的一张成为当前选中的壁纸。iOS 26 起 PosterBoard 刷新扩展时会清空 `descriptors` 目录里的外来文件。\n- **写入前检查**：压缩包里找不到壁纸描述符时直接报错，不再把整个压缩包当成一个描述符写入。\n- **不再复制压缩包里的 Mac 残留文件**：复制时跳过 `__MACOSX`、`.DS_Store` 和 `._` 开头的文件。\n- **不再整体覆盖 PosterBoard 偏好文件**：只设置 `PBF_RESET_FILE_PROTECTIONS`，设备原有的其他键保持不变。\n\n## 安装\n\n`HotCards-unsigned.ipa` 未签名，安装前需要用你自己的证书签名：\n\n- **SideStore / AltStore**：在设备上用你的 Apple ID 签名并安装，免费账号每 7 天需要刷新一次。\n- **Sideloadly / Apple Configurator / Xcode**：在电脑上用开发者证书签名后安装。\n- **TrollStore**：在它支持的系统版本上可以直接安装。\n\n签名时 `application-identifier` 要与安装后的 bundle ID 一致，多数签名工具会自动处理，不要只改其中一个。\n\n安装后打开应用，进入“访问”标签页，点“运行访问检查”。",
+      "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
+      "size": 5370356,
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildNumber": "1.4.0",
+          "date": "2026-12-20T12:18:06Z",
+          "localizedDescription": "## 更新\n\n- **修复写入壁纸后 PosterBoard 崩溃**（#7）：iOS 18 及以上不再把同一个壁纸 UUID 写进两个扩展目录。PosterBoard 载入数据存储时遇到重复的 UUID 会在 `+[PFPosterCollection postersByUUID:]` 里崩溃，壁纸选择界面打不开。\n- **新增“移除重复的描述符”**：已经受影响的设备在壁纸标签页点一次即可恢复，现有壁纸保留。\n- **iOS 26 及以上改用配置方式写入**：描述符写入扩展的 `configurations` 目录，补上三个实例配置文件，并在数据存储的 SQLite 数据库里登记为用户壁纸，最后写入的一张成为当前选中的壁纸。iOS 26 起 PosterBoard 刷新扩展时会清空 `descriptors` 目录里的外来文件。\n- **写入前检查**：压缩包里找不到壁纸描述符时直接报错，不再把整个压缩包当成一个描述符写入。\n- **不再复制压缩包里的 Mac 残留文件**：复制时跳过 `__MACOSX`、`.DS_Store` 和 `._` 开头的文件。\n- **不再整体覆盖 PosterBoard 偏好文件**：只设置 `PBF_RESET_FILE_PROTECTIONS`，设备原有的其他键保持不变。\n\n## 安装\n\n`HotCards-unsigned.ipa` 未签名，安装前需要用你自己的证书签名：\n\n- **SideStore / AltStore**：在设备上用你的 Apple ID 签名并安装，免费账号每 7 天需要刷新一次。\n- **Sideloadly / Apple Configurator / Xcode**：在电脑上用开发者证书签名后安装。\n- **TrollStore**：在它支持的系统版本上可以直接安装。\n\n签名时 `application-identifier` 要与安装后的 bundle ID 一致，多数签名工具会自动处理，不要只改其中一个。\n\n安装后打开应用，进入“访问”标签页，点“运行访问检查”。",
+          "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
+          "size": 5370356
+        },
+        {
+          "version": "1.3.0",
+          "buildNumber": "1.3.0",
+          "date": "2026-12-16T06:05:15Z",
+          "localizedDescription": "## 更新\n\n- **繁体中文（台湾）本地化**（#4，感谢 @brynsh）：新增完整 `zh-Hant` 本地化支持。\n- **恢复默认密码键盘**（#5）：密码键盘标签页新增“恢复默认密码键盘”按钮，可一键清空 `TelephonyUI-10`、`-9`、`-8` 中的自定义按键缓存文件，锁屏或重启后即可让 iOS 重新生成默认键盘。\n- **修复 PosterBoard 容器自动查找**（#6）：优先通过 PosterBoard 独有目录与偏好文件特征（`PRBPosterExtensionDataStore` 等）定位 `com.apple.PosterBoard` 容器，不再依赖真机上 `root:0600` 不可读的 `.com.apple.mobile_container_manager.metadata.plist`，解决 iOS 27.2.1 等系统上报找不到 PosterBoard 容器的问题。\n\n## 安装\n\n`HotCards-unsigned.ipa` 未签名，安装前需要用你自己的证书签名：\n\n- **SideStore / AltStore**：在设备上用你的 Apple ID 签名并安装，免费账号每 7 天需要刷新一次。\n- **Sideloadly / Apple Configurator / Xcode**：在电脑上用开发者证书签名后安装。\n- **TrollStore**：在它支持的系统版本上可以直接安装。\n\n签名时 `application-identifier` 要与安装后的 bundle ID 一致，多数签名工具会自动处理，不要只改其中一个。\n\n安装后打开应用，进入“访问”标签页，点“运行访问检查”。",
+          "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.3.0/HotCards-unsigned.ipa",
+          "size": 5355008
+        },
+        {
+          "version": "1.2.0",
+          "buildNumber": "1.2.0",
+          "date": "2026-12-15T08:55:50Z",
+          "localizedDescription": "## 更新\n\n- **钱包官方卡面下载**（#1）：单张卡片控制栏新增下载按钮，右上角菜单支持批量下载当前列表的官方卡面。支持无损保存到相册、通过系统分享存到“文件”，以及批量导出为 ZIP；同时支持 PNG 与交通卡矢量 PDF 卡面。\n- **列表与图片懒加载**（#2）：钱包卡片页改用 `LazyVStack` + 内存受限缩略图缓存按需异步解码，扫描和启动阶段不再一次性解码所有卡面，大幅提升多卡/多票券时的滚动流畅度。\n- **卡片 / 票券筛选**（#2）：自动区分支付/交通/门禁卡片与标准条码票券（登机牌、优惠券、门票、会员卡等），新增“卡片 / 票券 / 全部”筛选栏并默认仅显示卡片，避免票券混杂且防止误刷。\n\n## 安装\n\n`HotCards-unsigned.ipa` 未签名，安装前需要用你自己的证书签名：\n\n- **SideStore / AltStore**：在设备上用你的 Apple ID 签名并安装，免费账号每 7 天需要刷新一次。\n- **Sideloadly / Apple Configurator / Xcode**：在电脑上用开发者证书签名后安装。\n- **TrollStore**：在它支持的系统版本上可以直接安装。\n\n签名时 `application-identifier` 要与安装后的 bundle ID 一致，多数签名工具会自动处理，不要只改其中一个。\n\n安装后打开应用，进入“访问”标签页，点“运行访问检查”。",
+          "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.2.0/HotCards-unsigned.ipa",
+          "size": 5324073
+        }
+      ]
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "subtitle": "去开屏广告：清零冻结广告素材",
+      "localizedDescription": "LaunchShield 是 iOS 去开屏广告工具：找出其他 App 缓存的开屏广告素材，先备份再原地清成 0 字节并冻结，让开屏广告出不来，随时可还原。移植了 WQFiles 的 WQAccess 容器访问层（bad / worse / Hotd0g / 内核四条通道，应用内切换，不注入 dylib），正式版最低 iOS 17.0。",
+      "iconURL": "https://raw.githubusercontent.com/soci-art/LaunchShield/main/IconDesigns/LaunchShield-icon-light-1024.png",
+      "tintColor": "#FF3B30",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.4.7",
+      "versionDate": "2026-12-19T04:18:11Z",
+      "versionDescription": "Nightly\n构建号：1\n\n本次为 prerelease 分支的 Nightly 滚动测试构建。\nIPA：LaunchShield-0.4.7-unsigned.ipa\n\n【公告】\n0.4.7 预发行：bad_query 的就绪判断和探测都修好了\n本版重点：\nbad_query 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（bad_query 拿不到父目录的授权）\n诊断复用这套探测：bad_query 不过就判未就绪，自动通道会接着试 hotd0g\nbad_query 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】\n\n- bad_query 探测位置修正：bad_query 只给容器里的路径签扩展（上游列的可访问路径是 /Data/Application/*），容器父目录 /Data/Application 本身拿不到授权。之前探针测的是父目录，于是出现了「诊断通过（自己的容器能拿到扩展）」和「实际不可用（父目录探测失败、所有操作被挡）」同时发生的情况。现在 bad_query 的探针换成一个别的应用容器：能授权、能列出才算可用（结果缓存 30 秒，避免每次判定都重新解析一遍 13 MB 的 LaunchServices 数据库）。\n- 诊断与可用性统一：bad_query 的诊断也调这套探针，不再只看自己的容器。探不过就判「未就绪」，「自动」通道会按 worse_query / bad_query → hotd0g → kernel 的顺序继续试 hotd0g。\n- bad_query 的容器枚举：不再直接列容器父目录（列不出来），改走 LaunchServices 数据库 + MCM 标识符表，和 hotd0g 的路径一致。\n- iOS 26.2 的 csstore 版式：按 26.2.1 设备的 layout hint 加了候选（bundle 记录 0x23c、container 偏移 +0x60；plugin 记录 0xe8、container 偏移 +0x60），之前只能匹配上「26」版式，1592 条容器路径里只映射出 4 条。\n- 上一版的内容都在：自动通道顺序（worse/bad → hotd0g → kernel）与失败续试、hotd0g 无版本上限、内存修复。\n- 版本号与构建号由本次运行手动指定；是否删除旧 Nightly 由本次运行选项决定，正式版和其他线的发行版不会被删除。\n\n安装与兼容：\n- 本 IPA 未签名，需要使用适合自身设备的签名方式签名后安装。\n- 具体可用通道取决于 iOS 版本、签名方式及签名中包含的 App Group 权限；请以应用内检测结果为准。",
+      "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.7/LaunchShield-0.4.7-unsigned.ipa",
+      "size": 3340035,
+      "versions": [
+        {
+          "version": "0.4.7",
+          "buildNumber": "0.4.7",
+          "date": "2026-12-19T04:18:11Z",
+          "localizedDescription": "Nightly\n构建号：1\n\n本次为 prerelease 分支的 Nightly 滚动测试构建。\nIPA：LaunchShield-0.4.7-unsigned.ipa\n\n【公告】\n0.4.7 预发行：bad_query 的就绪判断和探测都修好了\n本版重点：\nbad_query 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（bad_query 拿不到父目录的授权）\n诊断复用这套探测：bad_query 不过就判未就绪，自动通道会接着试 hotd0g\nbad_query 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】\n\n- bad_query 探测位置修正：bad_query 只给容器里的路径签扩展（上游列的可访问路径是 /Data/Application/*），容器父目录 /Data/Application 本身拿不到授权。之前探针测的是父目录，于是出现了「诊断通过（自己的容器能拿到扩展）」和「实际不可用（父目录探测失败、所有操作被挡）」同时发生的情况。现在 bad_query 的探针换成一个别的应用容器：能授权、能列出才算可用（结果缓存 30 秒，避免每次判定都重新解析一遍 13 MB 的 LaunchServices 数据库）。\n- 诊断与可用性统一：bad_query 的诊断也调这套探针，不再只看自己的容器。探不过就判「未就绪」，「自动」通道会按 worse_query / bad_query → hotd0g → kernel 的顺序继续试 hotd0g。\n- bad_query 的容器枚举：不再直接列容器父目录（列不出来），改走 LaunchServices 数据库 + MCM 标识符表，和 hotd0g 的路径一致。\n- iOS 26.2 的 csstore 版式：按 26.2.1 设备的 layout hint 加了候选（bundle 记录 0x23c、container 偏移 +0x60；plugin 记录 0xe8、container 偏移 +0x60），之前只能匹配上「26」版式，1592 条容器路径里只映射出 4 条。\n- 上一版的内容都在：自动通道顺序（worse/bad → hotd0g → kernel）与失败续试、hotd0g 无版本上限、内存修复。\n- 版本号与构建号由本次运行手动指定；是否删除旧 Nightly 由本次运行选项决定，正式版和其他线的发行版不会被删除。\n\n安装与兼容：\n- 本 IPA 未签名，需要使用适合自身设备的签名方式签名后安装。\n- 具体可用通道取决于 iOS 版本、签名方式及签名中包含的 App Group 权限；请以应用内检测结果为准。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.7/LaunchShield-0.4.7-unsigned.ipa",
+          "size": 3340035
+        },
+        {
+          "version": "0.4.4",
+          "buildNumber": "0.4.4",
+          "date": "2026-12-19T04:18:12Z",
+          "localizedDescription": "LaunchShield 0.4.4 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.4-unsigned.ipa\n\n【公告】\n0.4.4 正式版：bad_query 的就绪判断和探测都修好了\n本版重点：\nbad_query 的可用性探测换成「给别的应用容器授权 + 列目录」，不再探容器父目录（bad_query 拿不到父目录的授权）\n诊断复用这套探测：bad_query 不过就判未就绪，自动通道会接着试 hotd0g\nbad_query 的应用列表改走 LaunchServices 数据库和 MCM 标识符表（和 hotd0g 一样），不再直接列容器父目录\n补上 iOS 26.2 的 .csstore 版式，26.2.1 上容器映射不再只有 4/1592\n【/公告】\n\n- bad_query 探测位置修正：bad_query 只给容器里的路径签扩展（上游列的可访问路径是 /Data/Application/*），容器父目录 /Data/Application 本身拿不到授权。之前探针测的是父目录，于是出现了「诊断通过（自己的容器能拿到扩展）」和「实际不可用（父目录探测失败、所有操作被挡）」同时发生的情况。现在 bad_query 的探针换成一个别的应用容器：能授权、能列出才算可用（结果缓存 30 秒，避免每次判定都重新解析一遍 13 MB 的 LaunchServices 数据库）。\n- 诊断与可用性统一：bad_query 的诊断也调这套探针，不再只看自己的容器。探不过就判「未就绪」，「自动」通道会按 worse_query / bad_query → hotd0g → kernel 的顺序继续试 hotd0g。\n- bad_query 的容器枚举：不再直接列容器父目录（列不出来），改走 LaunchServices 数据库 + MCM 标识符表，和 hotd0g 的路径一致。\n- iOS 26.2 的 csstore 版式：按 26.2.1 设备的 layout hint 加了候选（bundle 记录 0x23c、container 偏移 +0x60；plugin 记录 0xe8、container 偏移 +0x60），之前只能匹配上「26」版式，1592 条容器路径里只映射出 4 条。\n- 上一版的内容都在：自动通道顺序（worse/bad → hotd0g → kernel）与失败续试、hotd0g 无版本上限、内存修复。\n- 安装与兼容：本 IPA 未签名，需要使用适合自身设备的签名方式签名后安装；具体可用通道取决于 iOS 版本、签名方式及签名中包含的 App Group 权限，请以应用内检测结果为准。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.4/LaunchShield-0.4.4-unsigned.ipa",
+          "size": 3340053
+        },
+        {
+          "version": "0.4.3",
+          "buildNumber": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的兜底；自动诊断仍按顺序尝试、第一条通过的生效。\n- 上一版的修复都在：通道日志内存 1 MiB 上限、授权失败 15 秒负缓存、选择应用页 2 分钟内复用列表、扫描与图标逐项释放临时内存。\n- 安装与兼容：本 IPA 未签名，需要使用适合自身设备的签名方式签名后安装；具体可用通道取决于 iOS 版本、签名方式及签名中包含的 App Group 权限，请以应用内检测结果为准。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "size": 3335519
+        }
+      ]
+    },
+    {
+      "name": "PeakLLM",
+      "bundleIdentifier": "com.peakllm.app",
+      "developerName": "jbjfnb666",
+      "subtitle": "端侧 LLM 与开发工作台（iOS 27）",
+      "localizedDescription": "PeakLLM 是面向 iOS 27 / arm64 的完全离线端侧 LLM 与开发工作台（针对 iPhone 18 Pro Max 12 GB 调优）：Metal 加速的 llama.cpp GGUF 推理引擎（含多模态 mtmd）、多云 API 客户端、工具调用 agent 工作区、9 视图文件管理器，Developer 版内嵌 a-Shell 运行时与 Swift 工具链；文件访问基于 hotd0g / worse_query。",
+      "iconURL": "https://raw.githubusercontent.com/jbjfnb666/PeakLLM/main/PeakLLM/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.1.0",
+      "versionDate": "2026-12-17T09:27:34Z",
+      "versionDescription": "## PeakLLM v1.1.0 — Public & Developer IPAs (unsigned, sanitized)\n\nBilingual release notes / 中英双语发布说明\n\n### What's new / 更新内容\n- **Local output limit fixed & max output slider up to 10,000,000 tokens**: local Agent tool calls no longer capped at 768 tokens; default output limit is 4096 (old 1024 setting auto-migrated); cloud requests have no fixed output cap. / 本地 Agent 输出不再被 768 tokens 截断，最大输出滑块上限提升到 10,000,000；默认 4096（旧 1024 自动迁移），云端不设固定输出上限。\n- **Non-interrupting queued interjections**: messages sent while a response or agent round is running are queued and sent automatically after the current round finishes (with pending chip and cancel). / 插话改为排队，当前整轮输出结束后自动发送，不再打断当前输出。\n- **60+ local GGUF models across 13 families**: Qwen3.5/3/2.5, GLM-4/GLM-Z1/GLM-4.6V, Gemma 4/3, Llama 3.x, DeepSeek R1 distills, Mistral, Phi, MiniCPM, SmolLM, LFM2.5, OLMo 2, Falcon3, TinyLlama; family grouping/filtering and native GGUF chat templates. / 新增 60+ 可部署本地模型，按模型家族分类筛选，支持 GGUF 原生聊天模板。\n- **`env` / `printenv` command & command directory discovery**: `env` prints environment including `PEAKLLM_BIN_DIRS`; `env --dirs` lists all command directories; file manager adds read-only **App Bundle** and **Command links** shortcuts; `Workspace/AppBundle/{bin,Library/bin,PkgSeed/Documents/bin,npm/bin,node_modules/.bin}` symlinks point to the current app bundle for agents to inspect commands. / 新增 env/printenv、命令目录清单、文件管理器 App 本体跳转与数据工作区 AppBundle 快捷链接。\n- **No default terminal timeout + unlimited `timeout` command**: terminal / SSH / Agent terminal tool default to no timeout; `timeout [OPTIONS] <seconds> <command>` supports decimals and s/m/h/d suffixes with no upper limit (0 disables timeout); Agent `timeout` parameter no longer clamped to 3–300. / 终端默认不设超时，新增秒数无上限的 timeout 命令，Agent timeout 参数不再限制 5–300。\n- **Full-screen interactive terminal + Ctrl+C / Force kill**: terminal card moved to top and enlarged; full-screen terminal is a continuous terminal window with inline prompt/cursor, direct typing, cursor movement/backspace/history/Tab/Esc/hardware keys, live streaming output, ⌃C interrupt and Force kill buttons (card and full-screen), plus fixed scrollback history and keyboard dismissal. / 终端卡片置顶放大，全屏交互式终端支持连续输入与流式输出、历史滚动、键盘收起、⌃C 中断与强制终止进程。\n\n### Assets / 发布文件\n- `PeakLLM-public.ipa` — Public edition / 公开版\n- `PeakLLM-developer.ipa.part1` + `PeakLLM-developer.ipa.part2` — Developer edition, split because GitHub release assets are limited to 2 GB per file / Developer 版，因 GitHub 单附件上限 2GB 而分卷\n- `merge-developer-ipa.sh` / `merge-developer-ipa.bat` — merge helper scripts with SHA-256 verification / 带 SHA-256 校验的合并脚本\n\n### Reassemble Developer IPA / 合并 Developer IPA\n```bash\ncat PeakLLM-developer.ipa.part1 PeakLLM-developer.ipa.part2 > PeakLLM-developer.ipa\n```\nOr use the helper scripts / 或使用合并脚本：\n```bash\n./merge-developer-ipa.sh\n```\n\n### Checksums / 校验和\n- `PeakLLM-public.ipa` SHA-256: `fc9a4b6add858f7597dda0ee0ad3a9c8dfb294e4d32b8780049d5e141dda1333`\n- `PeakLLM-developer.ipa.part1` SHA-256: `a909afa2477f1635d2d351c477ad4e0feca7a69d3b8528760c2516091598078b`\n- `PeakLLM-developer.ipa.part2` SHA-256: `1a11efd3ef191024d8e41959e7d068836905ac7fda1ed1d4d4bffb0e26d7b9ce`\n- Full `PeakLLM-developer.ipa` SHA-256 (after merging): `8848e741b1ef64ca2099d2d55d7542471a76bfa43ef5f1f5788ff64eb1c6c0ee`\n\n### Important / 重要说明\n- Both IPAs are built from the sanitized source in this repository. / 两个 IPA 均由本仓库脱敏源码构建。\n- They are **unsigned** and contain **no embedded provisioning profile, personal certificate, private key, device UDID, or personal signing identity**. / 均为**未签名** IPA，不包含描述文件、个人证书、私钥、设备 UDID 或个人签名身份。\n- Install on a non-jailbroken device after re-signing with your own Apple ID / development certificate (AltStore/SideStore, Sideloadly, Feather, Xcode, etc.). / 非越狱设备请使用自己的 Apple ID / 开发证书重签后安装。\n- Main app, vendor binaries, and bundle metadata are unsigned; some third-party runtime frameworks may keep their upstream signatures. / 主程序、vendor 二进制与包元数据未签名；部分第三方运行时框架可能保留上游签名。",
+      "downloadURL": "https://github.com/jbjfnb666/PeakLLM/releases/download/v1.1.0/PeakLLM-public.ipa",
+      "size": 10806305,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildNumber": "1.1.0",
+          "date": "2026-12-17T09:27:34Z",
+          "localizedDescription": "## PeakLLM v1.1.0 — Public & Developer IPAs (unsigned, sanitized)\n\nBilingual release notes / 中英双语发布说明\n\n### What's new / 更新内容\n- **Local output limit fixed & max output slider up to 10,000,000 tokens**: local Agent tool calls no longer capped at 768 tokens; default output limit is 4096 (old 1024 setting auto-migrated); cloud requests have no fixed output cap. / 本地 Agent 输出不再被 768 tokens 截断，最大输出滑块上限提升到 10,000,000；默认 4096（旧 1024 自动迁移），云端不设固定输出上限。\n- **Non-interrupting queued interjections**: messages sent while a response or agent round is running are queued and sent automatically after the current round finishes (with pending chip and cancel). / 插话改为排队，当前整轮输出结束后自动发送，不再打断当前输出。\n- **60+ local GGUF models across 13 families**: Qwen3.5/3/2.5, GLM-4/GLM-Z1/GLM-4.6V, Gemma 4/3, Llama 3.x, DeepSeek R1 distills, Mistral, Phi, MiniCPM, SmolLM, LFM2.5, OLMo 2, Falcon3, TinyLlama; family grouping/filtering and native GGUF chat templates. / 新增 60+ 可部署本地模型，按模型家族分类筛选，支持 GGUF 原生聊天模板。\n- **`env` / `printenv` command & command directory discovery**: `env` prints environment including `PEAKLLM_BIN_DIRS`; `env --dirs` lists all command directories; file manager adds read-only **App Bundle** and **Command links** shortcuts; `Workspace/AppBundle/{bin,Library/bin,PkgSeed/Documents/bin,npm/bin,node_modules/.bin}` symlinks point to the current app bundle for agents to inspect commands. / 新增 env/printenv、命令目录清单、文件管理器 App 本体跳转与数据工作区 AppBundle 快捷链接。\n- **No default terminal timeout + unlimited `timeout` command**: terminal / SSH / Agent terminal tool default to no timeout; `timeout [OPTIONS] <seconds> <command>` supports decimals and s/m/h/d suffixes with no upper limit (0 disables timeout); Agent `timeout` parameter no longer clamped to 3–300. / 终端默认不设超时，新增秒数无上限的 timeout 命令，Agent timeout 参数不再限制 5–300。\n- **Full-screen interactive terminal + Ctrl+C / Force kill**: terminal card moved to top and enlarged; full-screen terminal is a continuous terminal window with inline prompt/cursor, direct typing, cursor movement/backspace/history/Tab/Esc/hardware keys, live streaming output, ⌃C interrupt and Force kill buttons (card and full-screen), plus fixed scrollback history and keyboard dismissal. / 终端卡片置顶放大，全屏交互式终端支持连续输入与流式输出、历史滚动、键盘收起、⌃C 中断与强制终止进程。\n\n### Assets / 发布文件\n- `PeakLLM-public.ipa` — Public edition / 公开版\n- `PeakLLM-developer.ipa.part1` + `PeakLLM-developer.ipa.part2` — Developer edition, split because GitHub release assets are limited to 2 GB per file / Developer 版，因 GitHub 单附件上限 2GB 而分卷\n- `merge-developer-ipa.sh` / `merge-developer-ipa.bat` — merge helper scripts with SHA-256 verification / 带 SHA-256 校验的合并脚本\n\n### Reassemble Developer IPA / 合并 Developer IPA\n```bash\ncat PeakLLM-developer.ipa.part1 PeakLLM-developer.ipa.part2 > PeakLLM-developer.ipa\n```\nOr use the helper scripts / 或使用合并脚本：\n```bash\n./merge-developer-ipa.sh\n```\n\n### Checksums / 校验和\n- `PeakLLM-public.ipa` SHA-256: `fc9a4b6add858f7597dda0ee0ad3a9c8dfb294e4d32b8780049d5e141dda1333`\n- `PeakLLM-developer.ipa.part1` SHA-256: `a909afa2477f1635d2d351c477ad4e0feca7a69d3b8528760c2516091598078b`\n- `PeakLLM-developer.ipa.part2` SHA-256: `1a11efd3ef191024d8e41959e7d068836905ac7fda1ed1d4d4bffb0e26d7b9ce`\n- Full `PeakLLM-developer.ipa` SHA-256 (after merging): `8848e741b1ef64ca2099d2d55d7542471a76bfa43ef5f1f5788ff64eb1c6c0ee`\n\n### Important / 重要说明\n- Both IPAs are built from the sanitized source in this repository. / 两个 IPA 均由本仓库脱敏源码构建。\n- They are **unsigned** and contain **no embedded provisioning profile, personal certificate, private key, device UDID, or personal signing identity**. / 均为**未签名** IPA，不包含描述文件、个人证书、私钥、设备 UDID 或个人签名身份。\n- Install on a non-jailbroken device after re-signing with your own Apple ID / development certificate (AltStore/SideStore, Sideloadly, Feather, Xcode, etc.). / 非越狱设备请使用自己的 Apple ID / 开发证书重签后安装。\n- Main app, vendor binaries, and bundle metadata are unsigned; some third-party runtime frameworks may keep their upstream signatures. / 主程序、vendor 二进制与包元数据未签名；部分第三方运行时框架可能保留上游签名。",
+          "downloadURL": "https://github.com/jbjfnb666/PeakLLM/releases/download/v1.1.0/PeakLLM-public.ipa",
+          "size": 10806305
+        },
+        {
+          "version": "1.0.0",
+          "buildNumber": "1.0.0",
+          "date": "2026-12-15T11:28:40Z",
+          "localizedDescription": "## PeakLLM v1.0.0 — Public & Developer IPAs (unsigned, sanitized)\n\nBilingual release notes / 中英双语发布说明\n\n### Assets / 发布文件\n- `PeakLLM-public.ipa` — Public edition / 公开版\n- `PeakLLM-developer.ipa.part1` + `PeakLLM-developer.ipa.part2` — Developer edition, split because GitHub release assets are limited to 2 GB per file / Developer 版，因 GitHub 单附件上限 2GB 而分卷\n\n### Reassemble Developer IPA / 合并 Developer IPA\n```bash\ncat PeakLLM-developer.ipa.part1 PeakLLM-developer.ipa.part2 > PeakLLM-developer.ipa\n```\n\n### Important / 重要说明\n- Both IPAs are built from the sanitized source in this repository. / 两个 IPA 均由本仓库脱敏源码构建。\n- They are **unsigned** and contain **no embedded provisioning profile, personal certificate, private key, device UDID, or personal signing identity**. / 均为**未签名** IPA，不包含描述文件、个人证书、私钥、设备 UDID 或个人签名身份。\n- Install on a non-jailbroken device after re-signing with your own Apple ID / development certificate (AltStore/SideStore, Sideloadly, Feather, Xcode, etc.). / 非越狱设备请使用自己的 Apple ID / 开发证书重签后安装。\n- Main app, vendor binaries, and bundle metadata are unsigned; some third-party runtime frameworks may keep their upstream signatures. / 主程序、vendor 二进制与包元数据未签名；部分第三方运行时框架可能保留上游签名。\n- Source placeholders: `YOURTEAMID`, `com.peakllm.app`; update `project.yml` and `scripts/entitlements*.plist` for your signing profile. / 源码使用 `YOURTEAMID`、`com.peakllm.app` 占位符，请按自己的签名配置修改。\n- Developer IPA includes the embedded a-Shell runtime and Appwright (AGPL-3.0) Swift toolchain; see `Licenses/Appwright/` and README for third-party notices. / Developer IPA 内嵌 a-Shell 运行时与 Appwright（AGPL-3.0）Swift 工具链，第三方许可见 `Licenses/Appwright/` 与 README。\n\n### Verification / 校验\nSee SHA-256 checksums below. / 校验值见下方。\n\n```text\n90ea44e2f4c8d80e58957f6cee74127a090ef843a4489525382a3e67849076be  PeakLLM-public.ipa\n71bbe65be164bd3b894d41923979857882d23cbdf5bfd89d6b20131f8da399e5  PeakLLM-developer.ipa.part1\ne4900f2b4e6345a1a74faa18c07f56cad0a66dc7ba2458fea3aa6c4b4d220740  PeakLLM-developer.ipa.part2\n```",
+          "downloadURL": "https://github.com/jbjfnb666/PeakLLM/releases/download/v1.0.0/PeakLLM-public.ipa",
+          "size": 10687571
+        }
+      ]
+    },
+    {
+      "name": "Drift",
+      "bundleIdentifier": "com.sociart.drift",
+      "developerName": "soci-art",
+      "subtitle": "PosterBoard 交互 / 视频壁纸（.tendies）",
+      "localizedDescription": "Drift 把 .tendies 壁纸包刷进 iOS 壁纸商店 / PosterBoard，刷完可在锁定屏幕壁纸选择器里选用：支持导入、修复、老格式转换、批量包，按合集/精选照片/Mercury/容器分类；涵盖 iOS 17–27，支持 hotd0g / worse_query / 恢复刷等多种方式。",
+      "iconURL": "https://raw.githubusercontent.com/soci-art/Drift/main/layout/Applications/Drift.app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#BF5AF2",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "3.5.7",
+      "versionDate": "2026-12-17T08:24:29Z",
+      "versionDescription": "📢 **Drift 3.5.7 更新公告**\n\n本版重点：\n- 本机壁纸管理新增导出：勾选已刷入的壁纸可导出为 .tendies，导出后弹出系统分享菜单，可直接分享，也可选「存储到文件」保存。\n- 管理页读取更稳：本机通道读不到壁纸商店时，自动回落内核通道再读；iOS 17/18 上 Hotd0g 探测失败时，管理页不再一片空白。\n- 管理页同时读取 configurations 与 descriptors 两处登记，列表更完整。\n- 删除回执时遍历所有通道清理，不再只认刷入时的原通道，换过通道刷入的壁纸也能删干净。\n\n构建 1。\n\n<!-- drift-release: 3.5.7 1 -->",
+      "downloadURL": "https://github.com/soci-art/Drift/releases/download/v3.5.7/Drift-3.5.7-unsigned.ipa",
+      "size": 12906059,
+      "versions": [
+        {
+          "version": "3.5.7",
+          "buildNumber": "3.5.7",
+          "date": "2026-12-17T08:24:29Z",
+          "localizedDescription": "📢 **Drift 3.5.7 更新公告**\n\n本版重点：\n- 本机壁纸管理新增导出：勾选已刷入的壁纸可导出为 .tendies，导出后弹出系统分享菜单，可直接分享，也可选「存储到文件」保存。\n- 管理页读取更稳：本机通道读不到壁纸商店时，自动回落内核通道再读；iOS 17/18 上 Hotd0g 探测失败时，管理页不再一片空白。\n- 管理页同时读取 configurations 与 descriptors 两处登记，列表更完整。\n- 删除回执时遍历所有通道清理，不再只认刷入时的原通道，换过通道刷入的壁纸也能删干净。\n\n构建 1。\n\n<!-- drift-release: 3.5.7 1 -->",
+          "downloadURL": "https://github.com/soci-art/Drift/releases/download/v3.5.7/Drift-3.5.7-unsigned.ipa",
+          "size": 12906059
+        },
+        {
+          "version": "alpha",
+          "buildNumber": "alpha",
+          "date": "2026-12-17T08:35:45Z",
+          "localizedDescription": "📢 **Drift Alpha 3.5.9 更新公告**\n\n本版重点：\n- 本机壁纸管理新增导出：勾选已刷入的壁纸可导出为 .tendies，导出后弹出系统分享菜单，可直接分享，也可选「存储到文件」保存。\n- 管理页读取更稳：本机通道读不到壁纸商店时，自动回落内核通道再读；iOS 17/18 上 Hotd0g 探测失败时，管理页不再一片空白。\n- 管理页同时读取 configurations 与 descriptors 两处登记，列表更完整。\n- 删除回执时遍历所有通道清理，不再只认刷入时的原通道，换过通道刷入的壁纸也能删干净。\n\n构建 1。\n\n<!-- drift-alpha: 3.5.9 1 -->",
+          "downloadURL": "https://github.com/soci-art/Drift/releases/download/alpha/Drift-3.5.9-unsigned.ipa",
+          "size": 12908289
+        },
+        {
+          "version": "nightly",
+          "buildNumber": "nightly",
+          "date": "2026-12-16T19:38:15Z",
+          "localizedDescription": "📢 **Drift 预发行 3.6.0 更新公告**\n\n本版重点：\n- 本机壁纸管理新增导出功能：勾选已刷入的壁纸后可导出为 `.tendies` 文件；导出完成后默认弹出系统分享菜单，由用户选择分享出去，或选择「存储到文件」保存到任意文件夹，文件可直接重新导入 Drift 再刷入。\n- 导出会原样打包整个描述符目录，视频、CAML、贴图、缩略图和 plist 等动画素材一并保留；Collections、Photos、Mercury 的类型会写入 `drift-export.json`，重新导入时自动识别。\n- 导出复用当前可用商店通道，`configurations` 和 `descriptors` 里的条目都能导出。\n- 本机壁纸管理读取与删除统一尝试所有可用通道：本机直刷 / Hotd0g直刷失败后自动回落内核直刷；带原始回执的删除也不再固定原通道，直到所有通道都未成功才报错。\n\n构建 1。\n\n<!-- drift-nightly: 3.6.0 1 -->",
+          "downloadURL": "https://github.com/soci-art/Drift/releases/download/nightly/Drift-3.6.0-unsigned.ipa",
+          "size": 12908274
+        }
+      ]
+    },
+    {
+      "name": "WCDuoGlass",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "QQ1828848182",
+      "subtitle": "微信液态玻璃（必须 LiveContainer）",
+      "localizedDescription": "WCDuoGlass 2.x 在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃界面：不注入 dylib、不重签微信、不越狱，只改微信本地实验缓存。README 明确要求必须在 LiveContainer 里运行（依赖 hotd0g 的签名身份校验，普通侧载签名会被内核中断），支持 iOS 26.0–27.3 RC。",
+      "iconURL": "https://raw.githubusercontent.com/QQ1828848182/WCDuoGlass-Hotd0g/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#07C160",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "2.1.0",
+      "versionDate": "2026-12-12T09:25:42Z",
+      "versionDescription": "必须在 LiveContainer 容器里运行。把 IPA 导入 LC 即可，不需要给这个 App 签名。",
+      "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
+      "size": 686477,
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildNumber": "2.1.0",
+          "date": "2026-12-12T09:25:42Z",
+          "localizedDescription": "必须在 LiveContainer 容器里运行。把 IPA 导入 LC 即可，不需要给这个 App 签名。",
+          "downloadURL": "https://github.com/QQ1828848182/WCDuoGlass-Hotd0g/releases/download/v2.1.0/WCDuoGlass-2.1.0-LC-unsigned.ipa",
+          "size": 686477
+        }
+      ]
+    },
+    {
+      "name": "RedGlassSwitch",
+      "bundleIdentifier": "dev.redglass.switch",
+      "developerName": "anothermio-pixel",
+      "subtitle": "小红书液态玻璃开启工具",
+      "localizedDescription": "RedGlassSwitch 是小红书液态玻璃开启工具：基于 hotd0g / worse_query 修改小红书本地配置 / 实验缓存，在直板 iPhone 上开启液态玻璃界面。支持 iOS 26+。",
+      "iconURL": "https://raw.githubusercontent.com/anothermio-pixel/RedGlassSwitch-build-116/main/native/RedGlassSwitch/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#FF2442",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.1.6",
+      "versionDate": "2026-12-13T03:56:45Z",
+      "versionDescription": "新增27.3rc的支持。",
+      "downloadURL": "https://github.com/anothermio-pixel/RedGlassSwitch-build-116/releases/download/v1.1.6/RedGlassSwitch-1.1.6-unsigned.ipa",
+      "size": 2026570,
+      "versions": [
+        {
+          "version": "1.1.6",
+          "buildNumber": "1.1.6",
+          "date": "2026-12-13T03:56:45Z",
+          "localizedDescription": "新增27.3rc的支持。",
+          "downloadURL": "https://github.com/anothermio-pixel/RedGlassSwitch-build-116/releases/download/v1.1.6/RedGlassSwitch-1.1.6-unsigned.ipa",
+          "size": 2026570
+        },
+        {
+          "version": "1.1.4",
+          "buildNumber": "1.1.4",
+          "date": "2026-12-13T05:51:05Z",
+          "localizedDescription": "自动构建的 unsigned IPA，请用 AltStore / SideStore 重新签名并保留 App Groups 后安装。",
+          "downloadURL": "https://github.com/anothermio-pixel/RedGlassSwitch-build-116/releases/download/v1.1.4/RedGlassSwitch-1.1.4-unsigned.ipa",
+          "size": 2026469
+        }
+      ]
+    },
+    {
+      "name": "聚合助手",
+      "bundleIdentifier": "com.nailongpocket.probe",
+      "developerName": "iosjs520",
+      "subtitle": "状态栏 / 图标 / 铃声 / 容器管理（hotd0g）",
+      "localizedDescription": "聚合助手是免越狱 iPhone 系统工具：微信液态玻璃 / 半屏相册与实验缓存锁定、状态栏（双卡运营商、网络制式、时钟、电量、信号格、Wi-Fi 格、隐藏图标与一键还原）、图标替换与红点角标清理、系统铃声导入、相机开关、应用容器文件浏览 / 导出 / 编辑、应用详情与空间透镜等。基于 hotd0g，普通自签名即可、无需 App Group，支持 iOS 17.0+，作者实测 iPhone 17 Pro Max / iOS 27.0.1。",
+      "iconURL": "https://raw.githubusercontent.com/iosjs520/JuheAssistant/main/docs/logo.png",
+      "tintColor": "#FF9F0A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "3.2.26",
+      "versionDate": "2026-12-16T18:05:16Z",
+      "versionDescription": "五 Tab 原生简洁 UI（底部 iOS 27 真机自动液态玻璃）\n\n新增：\n- 数据迁移向导：预览、自动备份目标、逐文件 SHA 校验、失败/一键回滚\n- 插件查看提取：导入 IPA/deb 查看注入插件，单个提取、多选打包 zip\n- IPA 信息：一屏看 Bundle/版本/架构/cryptid/描述文件到期/entitlements/权限/扩展\n- 授权钥匙：沙盒 Token 导入/导出（原理参照 huami1314 Facet/BattLab，界面自有设计）\n\n修复：铃声登记覆盖隐患、Library 授权 fid 优先、删除电池硬编码数据。\n\n未签名 IPA，SHA-256: 3c0745467964b0228bce19484453f525b973bf847cec6305fb739f268103c9a6\n用自己的签名工具自签名安装，可覆盖旧版。",
+      "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
+      "size": 1615780,
+      "versions": [
+        {
+          "version": "3.2.26",
+          "buildNumber": "3.2.26",
+          "date": "2026-12-16T18:05:16Z",
+          "localizedDescription": "五 Tab 原生简洁 UI（底部 iOS 27 真机自动液态玻璃）\n\n新增：\n- 数据迁移向导：预览、自动备份目标、逐文件 SHA 校验、失败/一键回滚\n- 插件查看提取：导入 IPA/deb 查看注入插件，单个提取、多选打包 zip\n- IPA 信息：一屏看 Bundle/版本/架构/cryptid/描述文件到期/entitlements/权限/扩展\n- 授权钥匙：沙盒 Token 导入/导出（原理参照 huami1314 Facet/BattLab，界面自有设计）\n\n修复：铃声登记覆盖隐患、Library 授权 fid 优先、删除电池硬编码数据。\n\n未签名 IPA，SHA-256: 3c0745467964b0228bce19484453f525b973bf847cec6305fb739f268103c9a6\n用自己的签名工具自签名安装，可覆盖旧版。",
+          "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
+          "size": 1615780
+        },
+        {
+          "version": "3.2.19",
+          "buildNumber": "3.2.19",
+          "date": "2026-12-15T18:43:35Z",
+          "localizedDescription": "授权 none 修复版\n\n- 没开 iCloud Drive 也能授权：载体三级兜底（CloudDocs → 父目录授权重试 → 自身容器），失败不再永久缓存\n- 删掉会打断连接的控制调用，连接断了自动重连，连接类失败重试一次，不再每次卡 8 秒\n- Library 子目录授权失败自动回退整体授权\n- 电池/铃声失败文案分类：授权失败不再误报成没开共享分析/目录不存在\n- 修 4 个小毛病：重复大文件文案、远程趣味制式死功能、状态栏死状态、更新比较 build\n\nSHA-256: 07a42a5caec0b7c93283ac40d7726492dcb022ab2754a11afad1bb43d40ce9e8\n未签名 IPA，自签名安装，Bundle ID com.nailongpocket.probe 可覆盖旧版。",
+          "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.19/JuheAssistant-3.2.19-unsigned.ipa",
+          "size": 1458748
+        },
+        {
+          "version": "3.2.18",
+          "buildNumber": "3.2.18",
+          "date": "2026-12-14T11:49:05Z",
+          "localizedDescription": "数据安全修复版：关 SQLite 原库写回/恢复覆盖/采样去重删除，备份双向校验，恢复演练六分类，重复文件全量比对，目录删除先备份。功能全保留。",
+          "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.18/JuheAssistant-3.2.18-unsigned.ipa",
+          "size": 1456488
+        }
+      ]
+    },
+    {
+      "name": "WorkTweaks",
+      "bundleIdentifier": "cc.forcequit.worse-query",
+      "developerName": "adnan120hz",
+      "subtitle": "MobileGestalt 隐藏功能解锁（worse_query）",
+      "localizedDescription": "WorkTweaks 是基于 worse_query 的 MobileGestalt 调整工具（iOS 18 / 26 / 27，按具体 build 校验）：24 项 tweaks（灵动岛、AOD、Apple Intelligence、Siri AI Cache Patch、台前调度、充电限制、Action Button 等）、MobileGestalt.plist 查看/编辑、CacheExtra 编辑器、App 数据浏览与缓存清理、PosterBoard 壁纸、备份与 Sandbox 日志；支持 LiveContainer 安装，部分功能需要 pairing / LocalDevVPN（Airlift）。",
+      "iconURL": "https://raw.githubusercontent.com/adnan120hz/WorkTweaks/main/icon.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "10.0",
+      "versionDate": "2026-12-15T12:28:49Z",
+      "versionDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and Camera Features\r\n- Buy Certificate is now Rp80.000 via QRIS\r\n- WorkTweaks can now create its own Loopback file for WireGuard — Create Loopback file in the app, then in WireGuard tap + and Create from file or archive. No applejr needed anymore\r\n- Fixed Plus/Pro package downloads being rejected for users who activated with Google login — your Plus/Pro was never expired. After updating, sign in with Google once again in Get Subscriptions, then download again\r\n\r\nFree:\r\n- Status Bar and Animation Speed fully free\r\n- Custom Resolution free 3x, restore is free\r\n- Deploy Package via Normal and WorkFile free\r\n- Community: deploy packages free with no limit\r\n\r\nLimits:\r\n- Battery Optimizer: 28 daemons free, the 6 bigger-saving daemons are subscription-only (Plus 2x apply, Pro unlimited)\r\n- SpringBoard Tweaks and SpringBoard Appearance — free 3x, Plus 6x, Pro unlimited\r\n- Community: social media credit and selling Paid files require Pro\r\n\r\nThank you for all the support\r\n\r\nhttps://vt.tiktok.com/ZSpVFjnVA/\r\n\r\nUse at your own risk!",
+      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+      "size": 35191242,
+      "versions": [
+        {
+          "version": "10.0",
+          "buildNumber": "10.0",
+          "date": "2026-12-15T12:28:49Z",
+          "localizedDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and Camera Features\r\n- Buy Certificate is now Rp80.000 via QRIS\r\n- WorkTweaks can now create its own Loopback file for WireGuard — Create Loopback file in the app, then in WireGuard tap + and Create from file or archive. No applejr needed anymore\r\n- Fixed Plus/Pro package downloads being rejected for users who activated with Google login — your Plus/Pro was never expired. After updating, sign in with Google once again in Get Subscriptions, then download again\r\n\r\nFree:\r\n- Status Bar and Animation Speed fully free\r\n- Custom Resolution free 3x, restore is free\r\n- Deploy Package via Normal and WorkFile free\r\n- Community: deploy packages free with no limit\r\n\r\nLimits:\r\n- Battery Optimizer: 28 daemons free, the 6 bigger-saving daemons are subscription-only (Plus 2x apply, Pro unlimited)\r\n- SpringBoard Tweaks and SpringBoard Appearance — free 3x, Plus 6x, Pro unlimited\r\n- Community: social media credit and selling Paid files require Pro\r\n\r\nThank you for all the support\r\n\r\nhttps://vt.tiktok.com/ZSpVFjnVA/\r\n\r\nUse at your own risk!",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+          "size": 35191242
+        },
+        {
+          "version": "9.0.1",
+          "buildNumber": "9.0.1",
+          "date": "2026-12-14T03:02:39Z",
+          "localizedDescription": "Introducing WorkTweaks v9.0.1\r\n\r\nFixed:\r\n- iOS 18 Icon Pack webclip icons showing empty\r\n- VPN tunnel detection for WireGuard loopback\r\n- Plus features staying locked after subscribing\r\n- Restore Resolution and Restore Status Bar are now free\r\n- Restore Passcode Theme back to the default keypad\r\n- App Data / Deploy WorkFile scan stops as soon as your target app is found\r\n- Animation Speed\r\n\r\nOptimized:\r\n- Status Bar is now fully free for everyone\r\n- New limits: SpringBoard Tweaks, and SpringBoard Appearance — free 3x, Plus 6x, Pro unlimited\r\n\r\nNew:\r\n- Animation Speed — make app open/close animations 2x faster or almost instant, plus Reduce Motion toggle\r\n\r\nDownload:\r\n\r\nThank you for all the support 😆",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v9.0.1/WorkTweaks-1ff0c9d9.ipa",
+          "size": 35110481
+        },
+        {
+          "version": "9.0",
+          "buildNumber": "9.0",
+          "date": "2026-12-13T12:29:35Z",
+          "localizedDescription": "# 🔥 WorkTweaks v9.0 🔥\r\n\r\n## What's new?\r\n\r\n- **Custom Screen Resolution** — change your iPhone's canvas width & height right from the app, with presets, custom values, and restore default anytime. **The first app that can custom resolution.** Free to try 1x, Plus +3, Pro unlimited.\r\n- **Status Bar** — custom carrier name, signal bars, network label, clock text/emoji, and hide VPN / Location / Alarm / Wi-Fi / cellular and more. iOS 17–27.3 RC, powered by hotd0g.\r\n- **SpringBoard Tweaks** — show build version in the status bar, freeze the Clock second hand, Metal HUD, and Accessory developer mode.\r\n- **Daemons / Battery Optimizer** — pick which background daemons to disable, no jailbreak.\r\n- **iOS 18 Icon Pack is now FREE** — no subscription needed.\r\n- **Community Marketplace** — browse and install deploy packages and PosterBoard .tindes made by the community, or publish your own repository.\r\n- **Deploy packages moved online** — the app is now much smaller (around 35 MB) and downloads only the package you install.\r\n- **Full subtype list** — iPhone 11 up to 18 Pro Max and Duo.\r\n- **20 languages**, with a System Language option that follows your iPhone.\r\n- **App Data / Deploy scan** — no time limit anymore, with live progress, and Deploy stops scanning as soon as your target app is found.\r\n- **Disable Liquid Glass** — now also turns the bottom tab bar solid.\r\n- **Buy A Certificate** — new menu in the app. Certificate replies within 1–2 days. 60rb rupiah\r\n- App Data ios 17.0 up to 27.3 rc\r\n- SpringBoard Appearance Passcode Theme ios 17.0 up to 27.3 rc\r\n- Fixed Vpn Tunnel Install wireguard on applejr.net\r\n\r\n## ⭐ Plus & Pro\r\n\r\n- Plus Rp5.000 · Pro Rp10.000\r\n- Subscribe: https://worktweaks-subscription.vercel.app\r\n- Custom Resolution: free 1x, Plus +3, Pro unlimited.\r\n\r\n## 🔗 Links\r\n\r\n- TikTok: https://vt.tiktok.com/ZSGkCoUDy/\r\n- Subscription: https://worktweaks-subscription.vercel.app\r\n- Comunity Deploy Package : https://worktweaks-subscription.vercel.app/community\r\nNOTE: SYNC ICLOUD DRIVE!!\r\nthanks ls nguyen information 😄\r\n\r\nThank you for all the support 🥹 Sorry for any bugs — please report them with your Log so they can be fixed fast.",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v9.0/WorkTweaks-89573e29.ipa",
+          "size": 34979359
+        }
+      ]
     }
   ]
 }
