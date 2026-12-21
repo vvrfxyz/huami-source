@@ -1,4 +1,4 @@
-# iOS 27 免越狱工具箱源 — hotd0g / worse_query / blobswap 生态（非官方 AltStore / LiveContainer 源）
+# 免越狱工具箱源 — hotd0g / worse_query / blobswap 生态（非官方 AltStore / LiveContainer 源）
 
 收集 GitHub 上适合 **iOS 27.0.1** 的 hotd0g / worse_query / blobswap 免越狱生态 App 的 Release IPA，整理成 AltStore 源格式。
 

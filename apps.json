@@ -1,6 +1,6 @@
 {
-  "name": "iOS 27 免越狱工具箱源",
-  "identifier": "com.vvrfxyz.ios27-toolbox.source",
+  "name": "免越狱工具箱源",
+  "identifier": "com.vvrfxyz.toolbox.source",
   "subtitle": "hotd0g / worse_query / blobswap 生态 App 非官方 AltStore 源",
   "description": "收集 GitHub 上适合 iOS 27.0.1 的 hotd0g / worse_query / blobswap 免越狱生态 App（huami1314 系列 + 自定义工具箱 + 文件管理 + 系统调校）的 Release IPA；下载链接直连各项目官方 GitHub Release，不经二次打包。由 GitHub Actions 每日自动同步。",
   "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
