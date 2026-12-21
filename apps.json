@@ -1,10 +1,10 @@
 {
-  "name": "huami1314 Apps (非官方镜像)",
+  "name": "huami1314 + hotd0g/worse_query 生态 (非官方镜像)",
   "identifier": "com.local.huami1314.mirror.source",
-  "subtitle": "Facet · WCLab · BattLab 非官方 AltStore 源",
-  "description": "把 huami1314 的 Facet / WCLab / BattLab GitHub Release IPA 整理成 AltStore 源格式；下载链接直连官方 GitHub Release，不经二次打包。由 GitHub Actions 每日自动同步。",
+  "subtitle": "huami1314 · hotd0g / worse_query 生态 App 非官方 AltStore 源",
+  "description": "整理 huami1314 的 Facet / WCLab / BattLab / GestaltX 以及 GitHub 上适合 iOS 27.0.1 的 hotd0g / worse_query（含 blobswap）生态 App 的 Release IPA；下载链接直连各项目官方 GitHub Release，不经二次打包。由 GitHub Actions 每日自动同步。",
   "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-  "website": "https://github.com/huami1314",
+  "website": "https://github.com/vvrfxyz/huami-source",
   "tintColor": "#1C1C1E",
   "featuredApps": [
     "com.huami.facet",
@@ -127,6 +127,414 @@
           "localizedDescription": "BattLab v0.1.1",
           "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
           "size": 268676
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "iOS 27 MobileGestalt 设备能力编辑器",
+      "localizedDescription": "GestaltX 是 MobileGestalt 编辑器（iOS 27.0–27.3 beta 1）：地区码/销售地区修改、灵动岛/AOD/Apple Intelligence 等设备预设、CacheExtra 字段编辑、备份与恢复，以及 Face ID 恢复等修复。走 worse_query，签名时必须保留可用的 App Group（AltStore/SideStore/Feather 默认支持；LiveContainer 下可能受签名限制）。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildNumber": "1.1.1",
+          "date": "2026-11-13T16:46:05Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794
+        },
+        {
+          "version": "1.0.7",
+          "buildNumber": "1.0.7",
+          "date": "2026-11-12T17:14:29Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
+          "size": 3563948
+        },
+        {
+          "version": "1.0.5",
+          "buildNumber": "1.0.5",
+          "date": "2026-11-11T03:45:16Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is marked unsupported.\n- Updated Korean translations ([#84](https://github.com/huamidev/GestaltX/pull/84)) and corrected mixed-language text in\n  Traditional Chinese and other locales ([#61](https://github.com/huamidev/GestaltX/pull/61)).\n- Renamed the Chinese Photos Clean Up preset to “照片消除”.\n- Corrected the Internal Build label and added confirmation before enabling\n  this system-wide flag ([#60](https://github.com/huamidev/GestaltX/pull/60)).\n\n### Fixed\n\n- Device access preserves existing App Group cache contents ([#55](https://github.com/huamidev/GestaltX/pull/55)).\n- Reverting Dynamic Island restores its layout together with its capability\n  flag, without discarding unrelated staged artwork changes ([#58](https://github.com/huamidev/GestaltX/pull/58)).\n- Original-value recovery now checks the cache generation and layout, keeps\n  unavailable originals distinct from missing fields, and avoids repeatedly\n  reading old backup history ([#65](https://github.com/huamidev/GestaltX/pull/65), [#66](https://github.com/huamidev/GestaltX/pull/66)).\n- Restoring an unchanged backup skips unnecessary device writes ([#69](https://github.com/huamidev/GestaltX/pull/69)).\n  Failed backup deletions remain retryable ([#70](https://github.com/huamidev/GestaltX/pull/70)), and local backup\n  replacement clears inherited device-ownership status ([#64](https://github.com/huamidev/GestaltX/pull/64)).\n- Exports of verified device backups carry device-bound proof ([#59](https://github.com/huamidev/GestaltX/pull/59)).\n  Temporary export files are removed after sharing or cancellation ([#62](https://github.com/huamidev/GestaltX/pull/62)).\n- Direct file imports are captured before confirmation is deferred ([#63](https://github.com/huamidev/GestaltX/pull/63)),\n  and coordinated reads run off the main thread ([#75](https://github.com/huamidev/GestaltX/pull/75)). Temporary provider\n  failures ([#74](https://github.com/huamidev/GestaltX/pull/74)) or one inaccessible App Group ([#71](https://github.com/huamidev/GestaltX/pull/71)) no longer block\n  other queued imports.\n- Shared import handling checks container boundaries, rejects symlink paths,\n  bounds filename metadata, and cleans abandoned files without interrupting\n  active writers ([#72](https://github.com/huamidev/GestaltX/pull/72), [#73](https://github.com/huamidev/GestaltX/pull/73), [#76](https://github.com/huamidev/GestaltX/pull/76)).\n- Device identity changes are rejected before system writes ([#67](https://github.com/huamidev/GestaltX/pull/67)).\n  Duplicate cache descriptors are validated ([#56](https://github.com/huamidev/GestaltX/pull/56)), and unchanged NaN\n  values compare consistently ([#68](https://github.com/huamidev/GestaltX/pull/68)).\n\n### Download and signing\n\n- Some users report incomplete downloads with Safari on iOS 27. If an IPA is\n  reported as damaged or cannot be extracted, download it again; it may take\n  several attempts. Try another browser if the issue persists. This has not\n  been confirmed as a Safari or iOS defect.\n- Re-sign with a certificate and profile containing at least one usable App\n  Group. Keep the share extension and configure a common App Group for both\n  the app and extension.\n\n**Full Changelog**: https://github.com/huamidev/GestaltX/compare/v1.0.4...v1.0.5",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
+          "size": 2942882
+        }
+      ]
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件浏览器 · App 数据管理 · 缓存清理",
+      "localizedDescription": "WQ Files 是 iOS 15–27 的文件浏览器、App 数据管理器和缓存清理工具：iOS 26–27 走 worse_query，iOS 15–18 与 27.3 beta 2+ 自动回退 hotd0g，免越狱、无需内核对漏洞。可浏览其他 App 容器、管理 App 数据、清理缓存。",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.9.80",
+      "versionDate": "2026-12-20T15:32:46Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest rows can still be in its -wal file. These actions now keep them together:\n  - **Copy and Duplicate** copy the rows still in the -wal, or refuse with a reason.\n  - **Delete** puts the database and its -wal, -journal and -shm into Recently Deleted together, and restores them together. If any of them can't be saved there, nothing is deleted.\n  - **Import** won't place a database beside a -wal left from another one. Importing a single file picks a free name instead; other ways of importing refuse with the reason.\n  - **Replace** and **File Backups restore** keep a database and its -wal in one backup, so undoing brings back the rows that were only in the -wal.\n  - **Restore** checks the whole set first and puts everything back if a step fails.\n- **Crash in hotd0g Local Setup (#122):** some signing tools force folder pickers to make a copy. iOS then refused the folder picker and WQ Files crashed. It now explains what to change instead.\n- **Unsaved edits:** these used to throw away unsaved changes. Now they ask first, as Back and Home do:\n  - swiping the Settings sheet down\n  - the full-screen back swipe on iOS 26\n  - switching design\n- **Cache Cleaner:**\n  - A custom folder inside Library/Caches, tmp or another custom folder is refused, with the reason. Overlapping folders added before are counted once.\n  - A removed target is no longer cleaned.\n  - Apps in **Excluded Apps** are skipped by the **Clean All App Caches** shortcut.\n  - Turning **Select Automatically** off also unselects the target, in every Cache Cleaner window.\n- **Backups and restores:**\n  - Saved to disk in a way that survives a sudden restart.\n  - A backup that fails its check no longer marks the app as backed up.\n  - A backup path too long to be opened again is refused.\n  - An empty backup is shown as not valid, with the reason, and doesn't mark the app as backed up.\n  - **Compare** stops right away when you tap Stop, even on large files.\n  - **App restore:** a restore that finished is no longer undone when saving its recovery note to disk could not be confirmed. The data from before stays in Backups until the next launch.\n- **Access Route:** where hotd0g is the only route (iOS 15 to 18, iOS 27.3+, or no App Group), Troubleshooting just says \"hotd0g\" instead of offering a choice that does nothing.\n- **iOS 15 to 17:** Settings and the startup check no longer ask for a hotd0g carrier folder, which those versions don't need.\n- **hotd0g:**\n  - Checks, listings and access requests share one connection attempt instead of each starting their own.\n  - Requests no longer stall behind a slow one.\n  - Settings shows \"Not checked yet\" until the carrier search has run.\n- **Themes:** importing a theme whose name matches another theme's file no longer overwrites it.\n- **File viewer:** text that only looks like a plist stays editable text.\n- **Wi-Fi sharing:** the password lockout counts each address separately.\n- **Shortcuts:**\n  - **Get File** and **List Folder** stay out of WQ Files' own Library.\n  - **Back Up App Data** and **Back Up App Group** also need the Read switch.\n- **SQLite viewer:** leaving the viewer just as a slow query started could crash WQ Files.\n- **Preparing stuck on screen:** opening media from a folder with an active search no longer leaves \"Preparing\" up for good.\n- **Delete during a search:** deleting a folder from search results asks its question instead of doing nothing.\n- **Smaller fixes:** many other small fixes to the file core, ZIP export, the Inspector, the update check, App names and the icon picker.\n\n## Translations\n\n- Everything new is translated in every language.\n- Serbian is in Latin script throughout.\n- Croatian and Serbian list iOS 15 again.\n- German grammar and terms are corrected.\n- Some messages that were still in English are now translated: Restore, Cache Cleaner and file viewer.\n\n## Credit\n\n001-001haha asked to reorder Favorites ([#123](https://github.com/kolbicz/WQFiles/issues/123)). Bionicblood asked for windows ([#121](https://github.com/kolbicz/WQFiles/issues/121)) and reported the thumbnail problems ([#118](https://github.com/kolbicz/WQFiles/issues/118)). godlyshart reported the hotd0g Local Setup crash ([#122](https://github.com/kolbicz/WQFiles/issues/122)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "size": 4250537,
+      "versions": [
+        {
+          "version": "0.9.80",
+          "buildNumber": "0.9.80",
+          "date": "2026-12-20T15:32:46Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest rows can still be in its -wal file. These actions now keep them together:\n  - **Copy and Duplicate** copy the rows still in the -wal, or refuse with a reason.\n  - **Delete** puts the database and its -wal, -journal and -shm into Recently Deleted together, and restores them together. If any of them can't be saved there, nothing is deleted.\n  - **Import** won't place a database beside a -wal left from another one. Importing a single file picks a free name instead; other ways of importing refuse with the reason.\n  - **Replace** and **File Backups restore** keep a database and its -wal in one backup, so undoing brings back the rows that were only in the -wal.\n  - **Restore** checks the whole set first and puts everything back if a step fails.\n- **Crash in hotd0g Local Setup (#122):** some signing tools force folder pickers to make a copy. iOS then refused the folder picker and WQ Files crashed. It now explains what to change instead.\n- **Unsaved edits:** these used to throw away unsaved changes. Now they ask first, as Back and Home do:\n  - swiping the Settings sheet down\n  - the full-screen back swipe on iOS 26\n  - switching design\n- **Cache Cleaner:**\n  - A custom folder inside Library/Caches, tmp or another custom folder is refused, with the reason. Overlapping folders added before are counted once.\n  - A removed target is no longer cleaned.\n  - Apps in **Excluded Apps** are skipped by the **Clean All App Caches** shortcut.\n  - Turning **Select Automatically** off also unselects the target, in every Cache Cleaner window.\n- **Backups and restores:**\n  - Saved to disk in a way that survives a sudden restart.\n  - A backup that fails its check no longer marks the app as backed up.\n  - A backup path too long to be opened again is refused.\n  - An empty backup is shown as not valid, with the reason, and doesn't mark the app as backed up.\n  - **Compare** stops right away when you tap Stop, even on large files.\n  - **App restore:** a restore that finished is no longer undone when saving its recovery note to disk could not be confirmed. The data from before stays in Backups until the next launch.\n- **Access Route:** where hotd0g is the only route (iOS 15 to 18, iOS 27.3+, or no App Group), Troubleshooting just says \"hotd0g\" instead of offering a choice that does nothing.\n- **iOS 15 to 17:** Settings and the startup check no longer ask for a hotd0g carrier folder, which those versions don't need.\n- **hotd0g:**\n  - Checks, listings and access requests share one connection attempt instead of each starting their own.\n  - Requests no longer stall behind a slow one.\n  - Settings shows \"Not checked yet\" until the carrier search has run.\n- **Themes:** importing a theme whose name matches another theme's file no longer overwrites it.\n- **File viewer:** text that only looks like a plist stays editable text.\n- **Wi-Fi sharing:** the password lockout counts each address separately.\n- **Shortcuts:**\n  - **Get File** and **List Folder** stay out of WQ Files' own Library.\n  - **Back Up App Data** and **Back Up App Group** also need the Read switch.\n- **SQLite viewer:** leaving the viewer just as a slow query started could crash WQ Files.\n- **Preparing stuck on screen:** opening media from a folder with an active search no longer leaves \"Preparing\" up for good.\n- **Delete during a search:** deleting a folder from search results asks its question instead of doing nothing.\n- **Smaller fixes:** many other small fixes to the file core, ZIP export, the Inspector, the update check, App names and the icon picker.\n\n## Translations\n\n- Everything new is translated in every language.\n- Serbian is in Latin script throughout.\n- Croatian and Serbian list iOS 15 again.\n- German grammar and terms are corrected.\n- Some messages that were still in English are now translated: Restore, Cache Cleaner and file viewer.\n\n## Credit\n\n001-001haha asked to reorder Favorites ([#123](https://github.com/kolbicz/WQFiles/issues/123)). Bionicblood asked for windows ([#121](https://github.com/kolbicz/WQFiles/issues/121)) and reported the thumbnail problems ([#118](https://github.com/kolbicz/WQFiles/issues/118)). godlyshart reported the hotd0g Local Setup crash ([#122](https://github.com/kolbicz/WQFiles/issues/122)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537
+        },
+        {
+          "version": "0.9.75",
+          "buildNumber": "0.9.75",
+          "date": "2026-12-18T17:00:09Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n  \n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626
+        },
+        {
+          "version": "0.9.74",
+          "buildNumber": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a folder's search field and choose **This Folder** or **Subfolders**. With Subfolders, type a name and tap Search to search everything below. The choice is remembered.\n- **Search results like a folder (#112):** in **Search Inside Folders** and **Largest Files**:\n  - Each result shows its size, kind and date, with the folder it's in below.\n  - ••• › **List** or **Icons**, and **Thumbnails**, the same setting as in folders.\n  - ••• › **Sort By**, in the same order as folders. Largest Files stays largest first.\n- **Copy several items (#112):** in Select, **Copy** sits next to Move, in folders and in search results. Open the destination and tap **Copy Here**. Anything moved or changed after you selected it is skipped and named, and the rest is copied. A name that's taken gets \"Name 2\".\n- **Path suggestions in Go to Path (#108):** as you type, matching folders and files appear under the field. Tap a folder to continue into it, like Tab in a shell, or a file to complete the path. Hidden entries appear once you type a dot. Where iOS won't list a folder, such as /private or /private/var, the folders on the way to the places WQ Files knows are suggested instead.\n- **Share Names / Share Paths:** in Select, share the selected names (in a folder) or full paths (in search results) as text, through AirDrop, Messages or Copy.\n\n## Changed\n\n- **Sizes count the space on disk (#110):** folder sizes, Apps, the Cache Cleaner and Largest Files count what a file takes on disk, as iOS Settings does. A sparse file, such as a disk image, no longer counts at its full length: its row shows \"(… on disk)\", and **Get Info** has an **On Disk** line.\n- **Sort By:** the direction is a choice of its own, such as **A–Z / Z–A**, **Newest / Oldest first** or **Largest / Smallest first**, instead of tapping the selected sort again.\n- **iPhone Duo (#111):** WQ Files fills the whole open screen, without the black bars or the strip on the right. iOS 27 sizes an app by the SDK its binary names; the build now names SDK 27.1. Nothing changes on other devices or on iOS 15 to 18.\n\n## Fixed\n\n- **Media controls opened WQ Files:** after a video or song played in WQ Files, tapping the media controls in the Dynamic Island, on the Lock Screen or in Control Center could open WQ Files, even after it was quit. The player now gives the audio back to other apps when it closes.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Docs\n\n- README: users report hotd0g working on iOS 27.3 and 27.4 beta 1 (#105).\n- README, Build and signing: how the build names SDK 27.1 while built with Xcode 26.\n\n## Credit\n\nhhh2210 found why the iPhone Duo's open screen was letterboxed, worked out the SDK version that fixes it, and tested the fix on a real Duo ([#111](https://github.com/kolbicz/WQFiles/pull/111)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978
+        }
+      ]
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "免越狱 iOS 定制工具箱（iOS 26–27.3）",
+      "localizedDescription": "Samae 是免越狱 iOS 定制工具箱（iOS 26.0+）：自定义 App 图标与图标主题（支持在线主题源）、动态壁纸、锁屏密码主题、主屏预设、角标、状态栏、隐藏系统开关（液态玻璃、动画等）与设备限制开关，全部支持自动备份。基于 hotd0g / blobswap，部分工具需要 App Group。",
+      "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#FF375F",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "2.6.2",
+      "versionDate": "2026-12-20T16:20:07Z",
+      "versionDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+      "size": 8206274,
+      "versions": [
+        {
+          "version": "2.6.2",
+          "buildNumber": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "localizedDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274
+        },
+        {
+          "version": "2.6",
+          "buildNumber": "2.6",
+          "date": "2026-12-20T11:53:36Z",
+          "localizedDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Generative Model Systems.\r\n- Apple Internal Features, Internal Build, Security Research Device, Internal Settings Bundle, Store Demo Mode.\r\n- Large raw MobileGestalt key reference added; routed through MCMExploit's class-7 token; automatic backup & restore of your original CacheExtra.\r\n\r\n## 🌐 Region & model spoofing\r\n- Region picker: Keep Current / US / Hong Kong / Japan / China / Taiwan / UK / Canada.\r\n- ProductType and A-number pickers for iPhone 18 Pro / Pro Max / Air.\r\n\r\n## 📶 New tool — OTA Update blocker\r\n- Sets SUQueryCustomerBuilds in softwareupdateservicesd and MobileSoftwareUpdate, and marks the device internal so iOS finds no signed OTAs — with a one-tap restore.\r\n\r\n## 🫧 Liquid Glass\r\n- New live preview with an iOS 27 compatibility warning.\r\n- Keys: Disable Liquid Glass, Solarium Fallback, Outer Refraction, Solarium HDR, build-check — plus 4 new ones: disable all specular highlights, remove clear-glass / dock / search-field shadows.\r\n- Honest in-app notes: not every key works on iOS 27. All SpringBoard keys now target the global preferences domain for better iOS 27 compatibility.\r\n\r\n## ⚙️ System Tweaks — expansion\r\n- Many new hidden SpringBoard toggles, reorganized into Spotlight, Alerts, Hardware Buttons, Notifications, Home Screen, Developer, Hidden Apps and Camera groups.\r\n- 18 new iPhone flags (flat icons, parallax/specular/shadow off, Home-button disables, system gestures, Lock Screen notifications/legal text, Camera Control via Action button + pose, video rotation, battery widget, Duet, internal apps, play sound on wake).\r\n- Demo Mode group; hide individual system apps via SBIconVisibility.\r\n\r\n## 🔢 Lock Screen & Camera\r\n- Passcode Theme live preview now matches the real Lock Screen: glass keypad, Dynamic Island, Emergency / Cancel.\r\n- Lock Screen zoom controls and hidden camera switches.\r\n\r\n## 📋 Configuration Profiles\r\n- Restriction & supervision switches with cleaner human-readable names, icons, and glass-styled buttons.\r\n\r\n## 🖼️ New tool — App Launch Images & 🔊 New tool — App Sound Files\r\n- Replace a per-app launch snapshot with any photo, or a per-app bundled sound with your own file — the original is always kept.\r\n- Glass-styled buttons and a cleaner, more transparent snapshot import button.\r\n- Fixed the search bar rendering unstyled on first open; App Sound Files search is now always visible.\r\n\r\n## 🎨 Theme & Tools\r\n- Custom card color / background now applies behind every row in the Tools list.\r\n- Added a search bar to the Tools home; the Welcome page was redesigned to the glass theme.\r\n\r\n## 🌍 Languages\r\n- Added Korean and Filipino — now 12 languages with full parity (English, Arabic, German, Spanish, French, Hindi, Japanese, Korean, Russian, Simplified & Traditional Chinese, Filipino).",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
+          "size": 8113947
+        },
+        {
+          "version": "2.5",
+          "buildNumber": "2.5",
+          "date": "2026-12-18T08:35:49Z",
+          "localizedDescription": "# Samae 2.5 🎉\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New **Display**, **Device**, **Intelligence**, **iPadOS** and **Advanced** groups with **35 capability flags**\r\n- 🏝️ Dynamic Island, 🌙 Always-On Display (incl. flipbook + high-luminance), 🔋 Charge Limit, 🔔 Boot Chime, 🚨 Crash Detection, 📸 Camera Control, 🔘 Action Button, 🖼️ HDR Photo Display, PWM, 🔌 DisplayPort, 💧 Liquid Glass low-power rendering, 🎚️ Audio Mix, 🎧 Spatial FaceTime Audio\r\n- ✨ Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Always-Listening Hey Siri\r\n- ✏️ Apple Pencil, 🪟 Stage Manager, 📱 iPad App Compatibility, **Enable iPadOS UI** (Medusa capabilities)\r\n- 🏗 Apple Internal Features, Internal Build, SRD, Internal Settings Bundle, 🏬 **Store Demo Mode**\r\n- 🔑 Routed through **MCMExploit**'s class-7 token for reliable access on supported iOS\r\n\r\n## 💾 MobileGestalt — Backup & Restore\r\n- Automatic snapshot of your original `CacheExtra` before the very first change\r\n- **Restore** button brings everything back to how it was\r\n- Prominent warning banner explains the risks and the reboot requirement\r\n\r\n## 🌍 Region & model spoofing\r\n- Region picker: Keep Current / 🇺🇸 US / 🇭🇰 HK / 🇯🇵 JP / 🇨🇳 CN / 🇹🇼 TW / 🇬🇧 UK / 🇨🇦 CA\r\n- ProductType identifier picker **and** A-number picker for iPhone 18 Pro / Pro Max / Air variants\r\n\r\n## 🚫 OTA Update blocker (new tool)\r\n- Sets `SUQueryCustomerBuilds` in `com.apple.softwareupdateservicesd.plist` and `com.apple.MobileSoftwareUpdate.plist`\r\n- On supported iOS (26.0 – 27.3 b1), also marks the device as internal in MobileGestalt so iOS queries internal Apple catalogs with no signed OTAs\r\n- Clear status section and a one-tap toggle to restore\r\n\r\n## 💧 Liquid Glass\r\n- 👁️ **Live preview** at the top: a sample notification and action buttons on a wallpaper so you can see what each toggle changes\r\n- ⚠️ Visible **iOS 27 compatibility warning** — some Solarium keys don't take effect on all 27 builds\r\n- 5 new keys: **Disable Liquid Glass**, **Enable Solarium Fallback**, **Disable Outer Refraction**, **Disable Solarium HDR**, **Ignore Liquid Glass app build check**\r\n\r\n## 📶 Status bar fix\r\n- New **Override network type** toggle, separate from the carrier-rename toggle\r\n- Renaming the carrier no longer replaces your real 5G/LTE indicator — the cellular override is now live-passthrough when you only renamed\r\n\r\n## ⏳ Screen Time\r\n- Now moves **both** `ScreenTimeAgent.plist` **and** `com.apple.ScreenTimeAgent.plist` to `.bak` so Screen Time cannot load on reboot\r\n- Restore pulls the in-place `.bak` back; falls back to an app-Documents safety copy\r\n- Idempotent — safely re-runnable even if one of the two files is missing on your build\r\n\r\n## 🏬 Demo Mode (new group in System Tweaks)\r\n- 7 Apple Store demo flags across `com.apple.springboard` and `com.apple.demo-settings`:\r\n  `StoreDemoMode`, `LockIcons`, `FProgramNumber`, `NanoPressDemoMode`, `SBStoreDemoAppLock`, `SBAllowsTestingStoreDemoMode`, `SBMenuBarDemoMode`\r\n- Plus the MobileGestalt `StoreDemoMode` capability flag for devices that check both sources\r\n- 🚨 Red danger footer explaining the risks (can lock Home Screen, block Control Center, delete web clips)\r\n\r\n## 📦 Icon Themes browser\r\n- Theme source editor redesigned: prominent URL card, large **Load** capsule, compact clipboard-icon Paste pill, quiet *\"Reset to default source\"* link\r\n- Removed the duplicated Grid/List picker (it already lives in the toolbar)\r\n\r\n## 🎨 Tools view theming fix\r\n- The custom card color / opacity / background now shows behind **every row** in the Tools list, including every NavigationLink (previously hidden by iOS 26's row chrome)\r\n\r\n## 🔐 Signing\r\n- App Group entitlement wired into **both** the main app and the SamaeWidgets extension for reliable MCM class-7 token minting\r\n\r\n## 🌐 Languages\r\n- Full parity across all 10 languages: English, العربية, Deutsch, Español, Français, हिन्दी, 日本語, Русский, 简体中文, 繁體中文\r\n\r\n---\r\n\r\n**Download:** `Samae-v2.5.ipa` below\r\n**Compatibility:** iOS 26.0 – 27.3 (some features gated to iOS 26.0 – 27.3 beta 1)",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+          "size": 7212513
+        }
+      ]
+    },
+    {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "subtitle": "给常用 App 打开液态玻璃界面",
+      "localizedDescription": "液态玻璃助手（LiquidGlassHelper）在非 iPhone Duo 的直板机上，用数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 打开液态玻璃界面。不注入、不重签、不越狱，只改 App 本地实验/灰度配置。支持 iOS 26.0–27.3 (RC)，README 明确支持 LiveContainer 安装。",
+      "iconURL": "https://raw.githubusercontent.com/zhosix/LiquidGlassHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.0.5",
+      "versionDate": "2026-12-19T18:29:14Z",
+      "versionDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+      "size": 1938883,
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildNumber": "1.0.5",
+          "date": "2026-12-19T18:29:14Z",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.5/LiquidGlassHelper-1.0.5.ipa",
+          "size": 1938883
+        },
+        {
+          "version": "1.0.4",
+          "buildNumber": "1.0.4",
+          "date": "2026-12-19T18:20:10Z",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.4/LiquidGlassHelper-1.0.4.ipa",
+          "size": 1938918
+        },
+        {
+          "version": "1.0.3",
+          "buildNumber": "1.0.3",
+          "date": "2026-12-17T13:54:26Z",
+          "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+          "size": 1937676
+        }
+      ]
+    },
+    {
+      "name": "Flake",
+      "bundleIdentifier": "xyz.squair.Flake",
+      "developerName": "squairdev",
+      "subtitle": "blobswap 壁纸应用",
+      "localizedDescription": "Flake 是简单的 blobswap 壁纸应用，支持 iOS 17.0–27.3：浏览壁纸库、应用壁纸、导入视频等。作者建议使用免费开发者证书或 LiveContainer 安装（付费证书可能不工作）。",
+      "iconURL": "https://raw.githubusercontent.com/squairdev/Flake/main/Flake.png",
+      "tintColor": "#FF9F0A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.2.5",
+      "versionDate": "2026-12-19T20:33:33Z",
+      "versionDescription": "# v1.2.5\r\n\r\n### Fixes\r\n- Tendies not importing hotfix",
+      "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+      "size": 2709036,
+      "versions": [
+        {
+          "version": "1.2.5",
+          "buildNumber": "1.2.5",
+          "date": "2026-12-19T20:33:33Z",
+          "localizedDescription": "# v1.2.5\r\n\r\n### Fixes\r\n- Tendies not importing hotfix",
+          "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+          "size": 2709036
+        },
+        {
+          "version": "1.2.4",
+          "buildNumber": "1.2.4",
+          "date": "2026-12-19T03:09:15Z",
+          "localizedDescription": "# v1.2.4\r\n\r\n### Features\r\n- Added \"downloading wallpaper\" alert \r\n- Added clear imports option to settings\r\n- Added warning text when 10+ wallpapers are imported\r\n### Fixes\r\n- Fixed importing bigger atums.world wallpapers\r\n- repo: changed preview icon to iOS 27's icon",
+          "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.4/Flake.ipa",
+          "size": 2698701
+        },
+        {
+          "version": "1.2.3",
+          "buildNumber": "1.2.3",
+          "date": "2026-12-17T00:45:33Z",
+          "localizedDescription": "# v1.2.3\r\n\r\n### Features\r\n- added app updater popup\r\n- added importing from external URL\r\n- added haptics\r\n\r\n### Fixes\r\n- fixed importing older apple wallpapers\r\n- fixed resetting collections/mercuryposter errors\r\n- fixed applying wallpapers not having access (#2)",
+          "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.3/Flake.ipa",
+          "size": 2690309
+        }
+      ]
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "developerName": "LinkPass888",
+      "subtitle": "PosterBoard 动态壁纸浏览与制作",
+      "localizedDescription": "Placard 可在 iOS 18+ 上浏览、创建、安装和管理 PosterBoard 壁纸：社区壁纸、导入 .tendies 包、用最长 12 秒的视频制作动态壁纸、查看/删除已安装壁纸。内置 hotd0g（默认，iOS 15–27.3，无需 App Group）和 worse_query（iOS 26+，需 App Group）两条通道，可在设置里切换。",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/placard/main/docs/images/app-icon.png",
+      "tintColor": "#BF5AF2",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "2.1.0",
+      "versionDate": "2026-12-17T08:21:38Z",
+      "versionDescription": "相对上游 frs0n/placard v2.0.3 的改动：\n\n- 新增 hotd0g 漏洞后端，与 worse_query 二选一，首页齿轮进入设置切换\n- 支持导入 blobswap 的 hotd0g 令牌（粘贴或剪贴板），已覆盖路径可跳过 hotd0g 链路\n- 软件支持版本：iOS/iPadOS 18.0 – 27.3（hotd0g 15.0 – 27.3，worse_query 26.0 – 27.2）\n\n---\n\nChanges relative to upstream frs0n/placard v2.0.3:\n\n- Added the hotd0g backend alongside worse_query, switchable in Settings from the home gear\n- Import blobswap hotd0g tokens (paste or clipboard) to skip the hotd0g chain on covered paths\n- Supported versions: iOS/iPadOS 18.0 – 27.3 (hotd0g 15.0 – 27.3, worse_query 26.0 – 27.2)",
+      "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
+      "size": 4168095,
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildNumber": "2.1.0",
+          "date": "2026-12-17T08:21:38Z",
+          "localizedDescription": "相对上游 frs0n/placard v2.0.3 的改动：\n\n- 新增 hotd0g 漏洞后端，与 worse_query 二选一，首页齿轮进入设置切换\n- 支持导入 blobswap 的 hotd0g 令牌（粘贴或剪贴板），已覆盖路径可跳过 hotd0g 链路\n- 软件支持版本：iOS/iPadOS 18.0 – 27.3（hotd0g 15.0 – 27.3，worse_query 26.0 – 27.2）\n\n---\n\nChanges relative to upstream frs0n/placard v2.0.3:\n\n- Added the hotd0g backend alongside worse_query, switchable in Settings from the home gear\n- Import blobswap hotd0g tokens (paste or clipboard) to skip the hotd0g chain on covered paths\n- Supported versions: iOS/iPadOS 18.0 – 27.3 (hotd0g 15.0 – 27.3, worse_query 26.0 – 27.2)",
+          "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
+          "size": 4168095
+        }
+      ]
+    },
+    {
+      "name": "ResSet 27",
+      "bundleIdentifier": "com.jondie.resset27",
+      "developerName": "Jond-ie",
+      "subtitle": "iOS 27 自定义屏幕分辨率",
+      "localizedDescription": "ResSet 27 是实验性的 iOS 27 分辨率修改工具（ResSet16 移植并适配 hotd0g）：按当前设备预设或手动设置宽高（可锁定比例），在 App 内写入偏好并 respring 生效，可一键重置为原生分辨率。支持 iOS 17–27，已在 iPhone 17e / iOS 27.0.1 测试。",
+      "iconURL": "https://raw.githubusercontent.com/Jond-ie/ResSet27/main/icon.png",
+      "tintColor": "#9D8DF1",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.1.0",
+      "versionDate": "2026-12-14T22:15:10Z",
+      "versionDescription": "Unsigned device build of ResSet 27.\n\nResSet 27 is a resolution changer based on ResSet16 and adapted for hotd0g. Tested on iPhone 17e running iOS 27.0.1. A device restart may be required after applying a change.\n\nThis IPA is unsigned and is provided as a build artifact. Sign it with your own certificate and provisioning profile before installing it.",
+      "downloadURL": "https://github.com/Jond-ie/ResSet27/releases/download/v0.1.0/ResSet27-unsigned.ipa",
+      "size": 161911,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildNumber": "0.1.0",
+          "date": "2026-12-14T22:15:10Z",
+          "localizedDescription": "Unsigned device build of ResSet 27.\n\nResSet 27 is a resolution changer based on ResSet16 and adapted for hotd0g. Tested on iPhone 17e running iOS 27.0.1. A device restart may be required after applying a change.\n\nThis IPA is unsigned and is provided as a build artifact. Sign it with your own certificate and provisioning profile before installing it.",
+          "downloadURL": "https://github.com/Jond-ie/ResSet27/releases/download/v0.1.0/ResSet27-unsigned.ipa",
+          "size": 161911
+        }
+      ]
+    },
+    {
+      "name": "HDManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "subtitle": "App 数据管理 · 备份 · 缓存清理",
+      "localizedDescription": "HDmanager 是基于 hotd0g 的 App 数据管理器、备份工具与按 App 缓存清理工具（iOS 16.0–27.3 RC）：直接列出 App 数据容器并测大小、导出/恢复可校验的 .wqbackup 备份包（带安全备份、写入后校验与回滚）、清理 Library/Caches 与 tmp、浏览 App 容器文件。",
+      "iconURL": "https://raw.githubusercontent.com/hseons/HDManager/main/HDManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#30D158",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "0.7.1-1",
+      "versionDate": "2026-12-14T10:26:43Z",
+      "versionDescription": "# HDmanager 0.7.1-1\n\nHDmanager is a separately maintained iOS app data manager powered by [hotd0g](https://github.com/lostfnm/hotd0g). **Minimum deployment target: iOS 16.0.** The versions listed by hotd0g upstream are not a list of iOS versions tested with HDmanager.\n\n- Add blobswap / hotd0g sandbox-token activation for app containers, `Media`, and `Library`.\n- Import issued tokens from the clipboard, consume them on launch, and use the activated roots before a normal hotd0g grant.\n- Add token status and clearing controls, active-path display, project links, and GPL attribution.\n- Add the release badge to the English and Simplified Chinese READMEs.\n\nThis release passed local tests, a simulator Debug build, and an unsigned device-target Release build. **Token lifetime across reboots, re-signing and individual iOS builds still needs device testing.** Re-signing must preserve the matching `application-identifier`; share import also needs the same App Group in both components.\n\nAssets: `HDmanager-0.7.1-1.ipa`, its `.sha256`, and `HDmanager-0.7.1-1-dSYM.zip`.\n\n---\n\nHDmanager 是独立维护的 iOS App 数据管理工具，访问层依赖 hotd0g。**最低部署版本为 iOS 16.0**；hotd0g 上游覆盖范围不等于 HDmanager 已实测系统范围。\n\n- 增加 blobswap / hotd0g 沙盒 Token 激活，覆盖 App 容器、`Media` 和 `Library`。\n- 支持从剪贴板导入 Token、启动时重新消费，并优先使用已激活根目录。\n- 增加 Token 状态与清除入口、活动路径展示、项目链接和 GPL 归属说明。\n- README 增加版本、系统、技术栈和许可证徽章。\n\n本次本地测试、模拟器 Debug 构建和设备目标无签名 Release 构建通过。**Token 在重启、重签和不同 iOS 构建上的有效期仍需真机回归。**重签时须保留匹配的 `application-identifier`；分享导入还需要主 App 和扩展使用相同 App Group。",
+      "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1-1/HDmanager-0.7.1-1.ipa",
+      "size": 1779246,
+      "versions": [
+        {
+          "version": "0.7.1-1",
+          "buildNumber": "0.7.1-1",
+          "date": "2026-12-14T10:26:43Z",
+          "localizedDescription": "# HDmanager 0.7.1-1\n\nHDmanager is a separately maintained iOS app data manager powered by [hotd0g](https://github.com/lostfnm/hotd0g). **Minimum deployment target: iOS 16.0.** The versions listed by hotd0g upstream are not a list of iOS versions tested with HDmanager.\n\n- Add blobswap / hotd0g sandbox-token activation for app containers, `Media`, and `Library`.\n- Import issued tokens from the clipboard, consume them on launch, and use the activated roots before a normal hotd0g grant.\n- Add token status and clearing controls, active-path display, project links, and GPL attribution.\n- Add the release badge to the English and Simplified Chinese READMEs.\n\nThis release passed local tests, a simulator Debug build, and an unsigned device-target Release build. **Token lifetime across reboots, re-signing and individual iOS builds still needs device testing.** Re-signing must preserve the matching `application-identifier`; share import also needs the same App Group in both components.\n\nAssets: `HDmanager-0.7.1-1.ipa`, its `.sha256`, and `HDmanager-0.7.1-1-dSYM.zip`.\n\n---\n\nHDmanager 是独立维护的 iOS App 数据管理工具，访问层依赖 hotd0g。**最低部署版本为 iOS 16.0**；hotd0g 上游覆盖范围不等于 HDmanager 已实测系统范围。\n\n- 增加 blobswap / hotd0g 沙盒 Token 激活，覆盖 App 容器、`Media` 和 `Library`。\n- 支持从剪贴板导入 Token、启动时重新消费，并优先使用已激活根目录。\n- 增加 Token 状态与清除入口、活动路径展示、项目链接和 GPL 归属说明。\n- README 增加版本、系统、技术栈和许可证徽章。\n\n本次本地测试、模拟器 Debug 构建和设备目标无签名 Release 构建通过。**Token 在重启、重签和不同 iOS 构建上的有效期仍需真机回归。**重签时须保留匹配的 `application-identifier`；分享导入还需要主 App 和扩展使用相同 App Group。",
+          "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1-1/HDmanager-0.7.1-1.ipa",
+          "size": 1779246
+        },
+        {
+          "version": "0.7.1",
+          "buildNumber": "0.7.1",
+          "date": "2026-12-13T02:17:14Z",
+          "localizedDescription": "# HDmanager 0.7.1\n\nHDmanager is a separately maintained iOS app data manager powered by [hotd0g](https://github.com/lostfnm/hotd0g). **Minimum deployment target: iOS 16.0.** The versions listed by hotd0g upstream are not a list of iOS versions tested with HDmanager.\n\n- List app containers directly, show app names first, then fill in storage sizes.\n- Fix the HDmanager share-import entry point and align the app/extension App Group configuration.\n- Keep the `.wqbackup` format compatible with WQManager. The [README](https://github.com/hseons/HDManager#readme) now includes English and Simplified Chinese documentation and shared UI screenshots with sample data.\n\nThis release passed local tests, a simulator Debug build and an unsigned device-target Release build. **Share import on iOS 16/17 devices and device first-load speed have not been tested.** Re-signing must preserve the matching `application-identifier` and, for share import, the same App Group in both components.\n\nAssets: `HDmanager-0.7.1.ipa`, its `.sha256`, and `HDmanager-0.7.1-dSYM.zip`.\n\n---\n\nHDmanager 是独立维护的 iOS App 数据管理工具，访问层依赖 hotd0g。**最低部署版本为 iOS 16.0**；hotd0g 上游覆盖范围不等于 HDmanager 已实测系统范围。\n\n- 直接列出 App 容器，先显示名称，随后补齐占用大小。\n- 修复 HDmanager 分享导入入口，统一主 App 与扩展的 App Group 配置。\n- 保持 `.wqbackup` 格式与 WQManager 兼容；README 新增中英文说明和示例数据界面截图。\n\n本次本地测试、模拟器 Debug 构建和设备目标无签名 Release 构建通过。**iOS 16/17 真机分享导入和真机首屏速度尚未测试。**重签时须保留匹配的 `application-identifier`；分享导入还需要主 App 和扩展使用相同 App Group。",
+          "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1/HDmanager-0.7.1.ipa",
+          "size": 2034374
+        }
+      ]
+    },
+    {
+      "name": "Filza-27",
+      "bundleIdentifier": "com.ahmedm.filza27",
+      "developerName": "AldeabAhmed",
+      "subtitle": "Filza 文件管理器（iOS 27 适配版）",
+      "localizedDescription": "Filza-27 是适配 iOS 27 的 Filza Jailed：通过 hotd0g / blobswap 获得对 mobile 所属 /private/var 路径的读写权限，可读写 App 容器、App Groups、Media 与 Library；root 所属路径仍然不可访问。无需越狱和 root。",
+      "iconURL": "https://raw.githubusercontent.com/AldeabAhmed/Filza-27/main/icon.png",
+      "tintColor": "#FF453A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "4.0",
+      "versionDate": "2026-12-12T19:19:09Z",
+      "versionDescription": "Filza-27.ipa",
+      "downloadURL": "https://github.com/AldeabAhmed/Filza-27/releases/download/v4.0/Filza-27.ipa",
+      "size": 14206202,
+      "versions": [
+        {
+          "version": "4.0",
+          "buildNumber": "4.0",
+          "date": "2026-12-12T19:19:09Z",
+          "localizedDescription": "Filza-27.ipa",
+          "downloadURL": "https://github.com/AldeabAhmed/Filza-27/releases/download/v4.0/Filza-27.ipa",
+          "size": 14206202
+        }
+      ]
+    },
+    {
+      "name": "Terminal_Jailed",
+      "bundleIdentifier": "com.jbjf.terminal_jailed_light",
+      "developerName": "jbjfnb666",
+      "subtitle": "免越狱 NewTerm 风格终端（a-Shell 运行时）",
+      "localizedDescription": "Terminal_Jailed 是免越狱的 NewTerm 风格终端工作区（iOS 18+，hotd0g / worse_query）：内置完整 a-Shell 运行时（Python 3.13、Perl、Node、FFmpeg、Vim、Helix、git、OpenSSH、curl、tar、jq 等 500+ 框架与 800+ 命令）、Swift/Clang 编译工具链、SSH/SFTP、文件管理。注意 light IPA 约 1.15 GB。",
+      "iconURL": "https://raw.githubusercontent.com/jbjfnb666/Terminal_Jailed/main/Terminal_Jailed/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#64D2FF",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17T18:36:20Z",
+      "versionDescription": "**English** | [简体中文](#中文版)\n\n# Terminal_Jailed v1.0.0\n\nA NewTerm-style jailbreak terminal app for iOS 18.0 and later, bundling the complete a-Shell 2.4.0 terminal runtime, an SSH/SFTP server, Hotd0g / worse_query exploit support, a multi-window terminal, a file manager with 9 viewers, and an on-device Swift/Clang toolchain.\n\n## Two editions (can be installed side by side)\n\n| | Full | Light |\n|---|---|---|\n| Bundle ID | `com.jbjf.terminal_jailed` | `com.jbjf.terminal_jailed_light` |\n| IPA size | **3.50 GB** (3,497,212,953 bytes; published as two `<2 GiB` parts + merge scripts) | **1.15 GB** (single file in this Release) |\n| Differences | Keeps all features plus TeX Live 2025/2026 data & engines | Removes all TeX Live data and engines, the Python A interpreter slot (217 `PythonA*` + `pythonA.framework`, automatically falls back to a single slot), `PkgSeed/Library/node_modules` (monaco/ace/mermaid/katex web-editor assets), and `pandoc`/`dot` unsupported by the upstream WASM runtime |\n\n## Light edition highlights\n\n- Opens in the `~/Documents/root` micro-environment by default (`usr/bin` collects all command links, 7 exploit directory shortcuts); every new terminal shows a hint and runs `ls` automatically.\n- SSH/SFTP server (libssh + OpenSSL, port 2222, users `mobile` / `root` / `terminal_jailed`, default password `alpine`) starts automatically when the app launches; fixed `libssh is not linked in this build` caused by overwritten vendor libraries not being re-signed.\n- Hotd0g (XPC sandbox escape) and worse_query (system data + system groups) with the default “Full Sandbox Escape” tier; verified on device as `tier=沙盒逃逸完整`.\n- Multi-window terminal, paste support, keyboard-occlusion fix, file manager (defaults to `root`, open/edit crash fixed) and text/hex/image/Plist/SQLite/ZIP/web/media/Quick Look viewers.\n- macOS Terminal-style `>_` app icon.\n\n## Release assets\n\n### Light\n- `Terminal_Jailed-light.ipa`\n  - Size: 1,154,152,838 bytes (~1.1 GB)\n  - SHA-256: `dc6920c046415319a159ca1a28e689676b45a4719aec3b5b43d4cf2d629daa3a`\n\n### Full (split parts)\n- `Terminal_Jailed-full.ipa.part1` — 1,900,000,000 bytes\n  - SHA-256: `b28984846315eaee0347f7284d595488d51811c42fc36efe70a10a2857753d55`\n- `Terminal_Jailed-full.ipa.part2` — 1,597,212,953 bytes\n  - SHA-256: `60fede5dae4899da3859c811127b79b3321dd88ecf7c7ee121380ad0587df569`\n- Merged Full IPA size: 3,497,212,953 bytes (~3.50 GB)\n- Download both parts and run `merge-full-ipa.sh` (macOS/Linux) or `merge-full-ipa.bat` (Windows); the script verifies both SHA-256 checksums and merges them into `Terminal_Jailed-full.ipa`.\n\n## Installation notes\n\n- Requires iOS 18.0 or later on both editions.\n- The IPAs are ad-hoc signed with a development provisioning profile restricted to device UDID `00008160-000A11AE08A1400A`; re-sign with TrollStore / AltStore / your own certificate to install on other devices.\n- The Light and Full editions use different Bundle IDs and can be installed side by side.\n- Source & build scripts: https://github.com/jbjfnb666/Terminal_Jailed\n\n---\n\n<a id=\"中文版\"></a>\n\n[English](#terminal_jailed-v100) | **简体中文**\n\n# Terminal_Jailed v1.0.0\n\nNewTerm 风格的 iOS 18.0 及以上越狱终端 App，内置完整 a-Shell 2.4.0 终端运行时、SSH/SFTP 服务器、Hotd0g / worse_query 漏洞支持、多窗口终端、文件管理器与 9 个查看器、端侧 Swift/Clang 工具链。\n\n## 两个版本（可同机共存）\n\n| | 完整版 Full | 轻量版 Light |\n|---|---|---|\n| Bundle ID | `com.jbjf.terminal_jailed` | `com.jbjf.terminal_jailed_light` |\n| IPA 体积 | **3.50 GB**（3,497,212,953 字节；因 GitHub 单资产上限 2 GiB，发布为 `.part1` / `.part2` 分卷 + 合并脚本） | **1.15 GB**（单文件，见本 Release 资产） |\n| 内容差异 | 保留全部功能与 TeX Live 2025/2026 数据及引擎 | 移除 TeX Live 全部数据与引擎、Python A 解释器槽（217 个 `PythonA*` + `pythonA.framework`，自动退回单槽）、`PkgSeed/Library/node_modules`（monaco/ace/mermaid/katex 等 Web 编辑器资源）、上游 WASM 运行时不支持的 `pandoc`/`dot` |\n\n## 轻量版特性\n\n- 终端默认进入 `~/Documents/root` 微型环境（`usr/bin` 汇集全部命令链接，7 个漏洞目录快捷链接），每次新开终端显示提示并自动执行 `ls`。\n- SSH/SFTP 服务（libssh + OpenSSL，端口 2222，用户 `mobile`/`root`/`terminal_jailed`，默认密码 `alpine`）App 启动后自动开启；已修复 vendor 库覆盖后未重签导致 `libssh is not linked in this build` 的问题。\n- Hotd0g（XPC 沙盒逃逸）与 worse_query（系统数据 + 系统组）默认“沙盒逃逸完整”，已实机验证 `tier=沙盒逃逸完整`。\n- 多窗口终端、粘贴、键盘遮挡修复、文件管理器（默认 root、打开/编辑闪退修复）与文本/十六进制/图片/Plist/SQLite/ZIP/网页/媒体/Quick Look 查看器。\n- macOS Terminal 风格 `>_` App 图标。\n\n## Release 资产\n\n### 轻量版\n- `Terminal_Jailed-light.ipa`\n  - 大小：1,154,152,838 字节（约 1.1 GB）\n  - SHA-256：`dc6920c046415319a159ca1a28e689676b45a4719aec3b5b43d4cf2d629daa3a`\n\n### 完整版（分卷）\n- `Terminal_Jailed-full.ipa.part1` — 1,900,000,000 字节\n  - SHA-256：`b28984846315eaee0347f7284d595488d51811c42fc36efe70a10a2857753d55`\n- `Terminal_Jailed-full.ipa.part2` — 1,597,212,953 字节\n  - SHA-256：`60fede5dae4899da3859c811127b79b3321dd88ecf7c7ee121380ad0587df569`\n- 合并后完整版 IPA 大小：3,497,212,953 字节（约 3.50 GB）\n- 下载两个分卷后运行 `merge-full-ipa.sh`（macOS/Linux）或 `merge-full-ipa.bat`（Windows），脚本会自动校验两个分卷的 SHA-256 并合并为 `Terminal_Jailed-full.ipa`。\n\n## 安装说明\n\n- 两个版本均要求 iOS 18.0 及以上系统。\n- IPA 为 ad-hoc 开发者签名（描述文件仅包含构建设备 UDID `00008160-000A11AE08A1400A`）；其他设备请使用 TrollStore / AltStore / 自备证书重签后安装。\n- 轻量版与完整版 Bundle ID 不同，可在同一设备同时安装。\n- 源码与构建脚本：https://github.com/jbjfnb666/Terminal_Jailed",
+      "downloadURL": "https://github.com/jbjfnb666/Terminal_Jailed/releases/download/v1.0.0/Terminal_Jailed-light.ipa",
+      "size": 1154152838,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildNumber": "1.0.0",
+          "date": "2026-12-17T18:36:20Z",
+          "localizedDescription": "**English** | [简体中文](#中文版)\n\n# Terminal_Jailed v1.0.0\n\nA NewTerm-style jailbreak terminal app for iOS 18.0 and later, bundling the complete a-Shell 2.4.0 terminal runtime, an SSH/SFTP server, Hotd0g / worse_query exploit support, a multi-window terminal, a file manager with 9 viewers, and an on-device Swift/Clang toolchain.\n\n## Two editions (can be installed side by side)\n\n| | Full | Light |\n|---|---|---|\n| Bundle ID | `com.jbjf.terminal_jailed` | `com.jbjf.terminal_jailed_light` |\n| IPA size | **3.50 GB** (3,497,212,953 bytes; published as two `<2 GiB` parts + merge scripts) | **1.15 GB** (single file in this Release) |\n| Differences | Keeps all features plus TeX Live 2025/2026 data & engines | Removes all TeX Live data and engines, the Python A interpreter slot (217 `PythonA*` + `pythonA.framework`, automatically falls back to a single slot), `PkgSeed/Library/node_modules` (monaco/ace/mermaid/katex web-editor assets), and `pandoc`/`dot` unsupported by the upstream WASM runtime |\n\n## Light edition highlights\n\n- Opens in the `~/Documents/root` micro-environment by default (`usr/bin` collects all command links, 7 exploit directory shortcuts); every new terminal shows a hint and runs `ls` automatically.\n- SSH/SFTP server (libssh + OpenSSL, port 2222, users `mobile` / `root` / `terminal_jailed`, default password `alpine`) starts automatically when the app launches; fixed `libssh is not linked in this build` caused by overwritten vendor libraries not being re-signed.\n- Hotd0g (XPC sandbox escape) and worse_query (system data + system groups) with the default “Full Sandbox Escape” tier; verified on device as `tier=沙盒逃逸完整`.\n- Multi-window terminal, paste support, keyboard-occlusion fix, file manager (defaults to `root`, open/edit crash fixed) and text/hex/image/Plist/SQLite/ZIP/web/media/Quick Look viewers.\n- macOS Terminal-style `>_` app icon.\n\n## Release assets\n\n### Light\n- `Terminal_Jailed-light.ipa`\n  - Size: 1,154,152,838 bytes (~1.1 GB)\n  - SHA-256: `dc6920c046415319a159ca1a28e689676b45a4719aec3b5b43d4cf2d629daa3a`\n\n### Full (split parts)\n- `Terminal_Jailed-full.ipa.part1` — 1,900,000,000 bytes\n  - SHA-256: `b28984846315eaee0347f7284d595488d51811c42fc36efe70a10a2857753d55`\n- `Terminal_Jailed-full.ipa.part2` — 1,597,212,953 bytes\n  - SHA-256: `60fede5dae4899da3859c811127b79b3321dd88ecf7c7ee121380ad0587df569`\n- Merged Full IPA size: 3,497,212,953 bytes (~3.50 GB)\n- Download both parts and run `merge-full-ipa.sh` (macOS/Linux) or `merge-full-ipa.bat` (Windows); the script verifies both SHA-256 checksums and merges them into `Terminal_Jailed-full.ipa`.\n\n## Installation notes\n\n- Requires iOS 18.0 or later on both editions.\n- The IPAs are ad-hoc signed with a development provisioning profile restricted to device UDID `00008160-000A11AE08A1400A`; re-sign with TrollStore / AltStore / your own certificate to install on other devices.\n- The Light and Full editions use different Bundle IDs and can be installed side by side.\n- Source & build scripts: https://github.com/jbjfnb666/Terminal_Jailed\n\n---\n\n<a id=\"中文版\"></a>\n\n[English](#terminal_jailed-v100) | **简体中文**\n\n# Terminal_Jailed v1.0.0\n\nNewTerm 风格的 iOS 18.0 及以上越狱终端 App，内置完整 a-Shell 2.4.0 终端运行时、SSH/SFTP 服务器、Hotd0g / worse_query 漏洞支持、多窗口终端、文件管理器与 9 个查看器、端侧 Swift/Clang 工具链。\n\n## 两个版本（可同机共存）\n\n| | 完整版 Full | 轻量版 Light |\n|---|---|---|\n| Bundle ID | `com.jbjf.terminal_jailed` | `com.jbjf.terminal_jailed_light` |\n| IPA 体积 | **3.50 GB**（3,497,212,953 字节；因 GitHub 单资产上限 2 GiB，发布为 `.part1` / `.part2` 分卷 + 合并脚本） | **1.15 GB**（单文件，见本 Release 资产） |\n| 内容差异 | 保留全部功能与 TeX Live 2025/2026 数据及引擎 | 移除 TeX Live 全部数据与引擎、Python A 解释器槽（217 个 `PythonA*` + `pythonA.framework`，自动退回单槽）、`PkgSeed/Library/node_modules`（monaco/ace/mermaid/katex 等 Web 编辑器资源）、上游 WASM 运行时不支持的 `pandoc`/`dot` |\n\n## 轻量版特性\n\n- 终端默认进入 `~/Documents/root` 微型环境（`usr/bin` 汇集全部命令链接，7 个漏洞目录快捷链接），每次新开终端显示提示并自动执行 `ls`。\n- SSH/SFTP 服务（libssh + OpenSSL，端口 2222，用户 `mobile`/`root`/`terminal_jailed`，默认密码 `alpine`）App 启动后自动开启；已修复 vendor 库覆盖后未重签导致 `libssh is not linked in this build` 的问题。\n- Hotd0g（XPC 沙盒逃逸）与 worse_query（系统数据 + 系统组）默认“沙盒逃逸完整”，已实机验证 `tier=沙盒逃逸完整`。\n- 多窗口终端、粘贴、键盘遮挡修复、文件管理器（默认 root、打开/编辑闪退修复）与文本/十六进制/图片/Plist/SQLite/ZIP/网页/媒体/Quick Look 查看器。\n- macOS Terminal 风格 `>_` App 图标。\n\n## Release 资产\n\n### 轻量版\n- `Terminal_Jailed-light.ipa`\n  - 大小：1,154,152,838 字节（约 1.1 GB）\n  - SHA-256：`dc6920c046415319a159ca1a28e689676b45a4719aec3b5b43d4cf2d629daa3a`\n\n### 完整版（分卷）\n- `Terminal_Jailed-full.ipa.part1` — 1,900,000,000 字节\n  - SHA-256：`b28984846315eaee0347f7284d595488d51811c42fc36efe70a10a2857753d55`\n- `Terminal_Jailed-full.ipa.part2` — 1,597,212,953 字节\n  - SHA-256：`60fede5dae4899da3859c811127b79b3321dd88ecf7c7ee121380ad0587df569`\n- 合并后完整版 IPA 大小：3,497,212,953 字节（约 3.50 GB）\n- 下载两个分卷后运行 `merge-full-ipa.sh`（macOS/Linux）或 `merge-full-ipa.bat`（Windows），脚本会自动校验两个分卷的 SHA-256 并合并为 `Terminal_Jailed-full.ipa`。\n\n## 安装说明\n\n- 两个版本均要求 iOS 18.0 及以上系统。\n- IPA 为 ad-hoc 开发者签名（描述文件仅包含构建设备 UDID `00008160-000A11AE08A1400A`）；其他设备请使用 TrollStore / AltStore / 自备证书重签后安装。\n- 轻量版与完整版 Bundle ID 不同，可在同一设备同时安装。\n- 源码与构建脚本：https://github.com/jbjfnb666/Terminal_Jailed",
+          "downloadURL": "https://github.com/jbjfnb666/Terminal_Jailed/releases/download/v1.0.0/Terminal_Jailed-light.ipa",
+          "size": 1154152838
+        }
+      ]
+    },
+    {
+      "name": "HotSkins",
+      "bundleIdentifier": "com.example.hotskin",
+      "developerName": "Dbxnzx",
+      "subtitle": "Apple Wallet 卡面皮肤（hotd0g）",
+      "localizedDescription": "HotSkins 是 AirCard-iOS 的 hotd0g 移植版：自定义 Apple Wallet 卡片外观，无需越狱、电脑、配对文件或本地 VPN，直接基于 hotd0g 沙盒逃逸工作。需要设备处于 hotd0g 支持的系统范围（iOS 15.0–27.3 RC）。",
+      "iconURL": "https://raw.githubusercontent.com/Dbxnzx/Hotskins/main/hotskin/HotSkin/Sources/Icon1024.png",
+      "tintColor": "#FFD60A",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.1",
+      "versionDate": "2026-12-13T20:11:01Z",
+      "versionDescription": "New design + App Icon",
+      "downloadURL": "https://github.com/Dbxnzx/Hotskins/releases/download/1.1/Skins.ipa",
+      "size": 507918,
+      "versions": [
+        {
+          "version": "1.1",
+          "buildNumber": "1.1",
+          "date": "2026-12-13T20:11:01Z",
+          "localizedDescription": "New design + App Icon",
+          "downloadURL": "https://github.com/Dbxnzx/Hotskins/releases/download/1.1/Skins.ipa",
+          "size": 507918
+        },
+        {
+          "version": "Release",
+          "buildNumber": "Release",
+          "date": "2026-12-13T17:01:44Z",
+          "localizedDescription": "Release of HotSkins",
+          "downloadURL": "https://github.com/Dbxnzx/Hotskins/releases/download/Release/Skins.ipa",
+          "size": 106498
+        }
+      ]
+    },
+    {
+      "name": "CarrierSwitch",
+      "bundleIdentifier": "com.aaron.carrierswitch",
+      "developerName": "campsv",
+      "subtitle": "双卡 Carrier Bundle 符号链接切换（风险自负）",
+      "localizedDescription": "CarrierSwitch 是双卡 iPhone 的 Carrier Bundle 符号链接切换工具：选择卡 1 或卡 2，备份 CarrierNBundle.bundle 符号链接后指向 CMCC、CMHK、CTM 或 NonPublicNetwork，回读校验，重启生效；内嵌 worse_query + hotd0g（本源收录 hotd0g-only 版，免 App Group）。外卡测速专项工具，有风险，使用前请看 README。",
+      "iconURL": "https://raw.githubusercontent.com/campsv/CarrierSwitch/main/CarrierSwitch/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "screenshots": [],
+      "version": "1.4.0",
+      "versionDate": "2026-12-19T15:04:35Z",
+      "versionDescription": "> **免责声明：外卡测速专项，出问题自己解决，别找任何人。**\n\nCarrierSwitch 1.4.0 (9) 是首个 GitHub 公开版本：用于双卡 iPhone 的 `CarrierNBundle.bundle` 符号链接切换，支持 **CMCC / CMHK / CTM / NonPublic**。\n\n## 本次版本\n\n- **BundleLinks 总开关**：关闭时锁定 `0555` 且切卡按钮禁用；打开才临时解锁 `0755`。\n- 切换成功后，如果下方的“切换后锁定 BundleLinks”开着，会按原流程自动锁回 `0555`，总开关也自动回到关闭。\n- 自动识别当前蜂窝数据卡（CoreTelephony 订阅上下文 / descriptor，失败回退手动）。\n- 卡1/卡2 独立备份与恢复；只改所选卡的符号链接。\n- 内置 worse_query 与 hotd0g；另有 TrollStore no-sandbox 版本。\n- 完整的源码、架构说明、测试与 GPL-3.0-or-later 许可。\n\n## 验证\n\n- 118 项主机检查、6 条 XCUITest 全部通过（iPhone 17 / iOS 27.2 模拟器，Xcode 27.2）。\n- GitHub Actions CI 通过。\n- 真机覆盖有限，详见 [VERIFICATION.md](https://github.com/campsv/CarrierSwitch/blob/main/VERIFICATION.md)。\n\n## 安装\n\n- `CarrierSwitch.ipa`：双通道版，用你的证书重签并保留 App Group entitlement。\n- `CarrierSwitch-hotd0g-only.ipa`：无 App Group 的备选版。\n- `CarrierSwitch-trollstore.tipa`：TrollStore 版（no-sandbox）。\n- `SHA256SUMS.txt`、`BUILD-INFO.txt`、源码包见本 Release 附件。\n\n**只改符号链接，不提供 carrier bundle 文件，不保证信号/网络效果。请先读 README 的兼容性与限制。**",
+      "downloadURL": "https://github.com/campsv/CarrierSwitch/releases/download/v1.4.0/CarrierSwitch-hotd0g-only.ipa",
+      "size": 1632331,
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildNumber": "1.4.0",
+          "date": "2026-12-19T15:04:35Z",
+          "localizedDescription": "> **免责声明：外卡测速专项，出问题自己解决，别找任何人。**\n\nCarrierSwitch 1.4.0 (9) 是首个 GitHub 公开版本：用于双卡 iPhone 的 `CarrierNBundle.bundle` 符号链接切换，支持 **CMCC / CMHK / CTM / NonPublic**。\n\n## 本次版本\n\n- **BundleLinks 总开关**：关闭时锁定 `0555` 且切卡按钮禁用；打开才临时解锁 `0755`。\n- 切换成功后，如果下方的“切换后锁定 BundleLinks”开着，会按原流程自动锁回 `0555`，总开关也自动回到关闭。\n- 自动识别当前蜂窝数据卡（CoreTelephony 订阅上下文 / descriptor，失败回退手动）。\n- 卡1/卡2 独立备份与恢复；只改所选卡的符号链接。\n- 内置 worse_query 与 hotd0g；另有 TrollStore no-sandbox 版本。\n- 完整的源码、架构说明、测试与 GPL-3.0-or-later 许可。\n\n## 验证\n\n- 118 项主机检查、6 条 XCUITest 全部通过（iPhone 17 / iOS 27.2 模拟器，Xcode 27.2）。\n- GitHub Actions CI 通过。\n- 真机覆盖有限，详见 [VERIFICATION.md](https://github.com/campsv/CarrierSwitch/blob/main/VERIFICATION.md)。\n\n## 安装\n\n- `CarrierSwitch.ipa`：双通道版，用你的证书重签并保留 App Group entitlement。\n- `CarrierSwitch-hotd0g-only.ipa`：无 App Group 的备选版。\n- `CarrierSwitch-trollstore.tipa`：TrollStore 版（no-sandbox）。\n- `SHA256SUMS.txt`、`BUILD-INFO.txt`、源码包见本 Release 附件。\n\n**只改符号链接，不提供 carrier bundle 文件，不保证信号/网络效果。请先读 README 的兼容性与限制。**",
+          "downloadURL": "https://github.com/campsv/CarrierSwitch/releases/download/v1.4.0/CarrierSwitch-hotd0g-only.ipa",
+          "size": 1632331
         }
       ]
     }
