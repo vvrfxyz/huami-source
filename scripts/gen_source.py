@@ -369,6 +369,14 @@ def get_json(url):
 
 def fetch_releases(repo, asset_pattern, max_releases=3):
     releases = get_json(f"https://api.github.com/repos/{repo}/releases?per_page={max_releases + 5}")
+    # GitHub usually returns newest first, but sort by publish time to be safe
+    # (a tag pushed later with an older publish date is still the one to show);
+    # releases without a publish date (drafts) are ignored.
+    releases = sorted(
+        (r for r in releases if r.get("published_at")),
+        key=lambda r: r["published_at"],
+        reverse=True,
+    )
     pattern = re.compile(asset_pattern)
     out = []
     for rel in releases:
