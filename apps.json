@@ -22,12 +22,28 @@
       "tintColor": "#1C1C1E",
       "category": "utilities",
       "screenshots": [],
-      "version": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "version": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344,
       "versions": [
+        {
+          "version": "0.4.8",
+          "buildNumber": "0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344
+        },
+        {
+          "version": "0.4.6",
+          "buildNumber": "0.4.6",
+          "date": "2026-12-30T15:48:10Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: option to remove the Dock background.\n- Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\n\n### Changed\n\n- Reorganized the Home Screen & Dock page: each tweak is a single switch with its settings shown inline.\n- Facet keeps working when you switch to another app and come back, instead of starting over.\n- Completed the English localization.\n\n### Fixed\n\n- Fixed Home Screen icons bunching up, overlapping or misaligning after changing the number of columns or rows.\n- Fixed changing the Dock column count disturbing the Home Screen icon layout.\n- Fixed Chinese full-width punctuation leaving an extra empty space after applying a font.\n- Fixed symbols the font actually contains (math signs, enclosed numbers, misc marks, Greek, …) showing blank after applying a Chinese/Korean font — the replacement now carries the font's full coverage.\n- Fixed brackets/parentheses overlapping into the next character.\n- Lock Screen clock font: fixed digits built from shared shapes rendering wrong, and kept tall digits within the clock's height.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4238354
+        },
         {
           "version": "0.4.5",
           "buildNumber": "0.4.5",
@@ -35,22 +51,6 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
           "size": 4176267
-        },
-        {
-          "version": "0.4.4",
-          "buildNumber": "0.4.4",
-          "date": "2026-12-29T13:35:18Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-          "size": 4107636
-        },
-        {
-          "version": "0.4.3",
-          "buildNumber": "0.4.3",
-          "date": "2026-12-29T10:08:10Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909
         }
       ]
     },
