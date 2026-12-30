@@ -564,12 +564,20 @@
       "tintColor": "#5E5CE6",
       "category": "utilities",
       "screenshots": [],
-      "version": "1.1.1",
-      "versionDate": "2026-12-19T14:19:51Z",
-      "versionDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
-      "size": 4147230,
+      "version": "1.2.0",
+      "versionDate": "2026-12-30T01:15:35Z",
+      "versionDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+      "size": 4153776,
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildNumber": "1.2.0",
+          "date": "2026-12-30T01:15:35Z",
+          "localizedDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+          "size": 4153776
+        },
         {
           "version": "1.1.1",
           "buildNumber": "1.1.1",
@@ -585,14 +593,6 @@
           "localizedDescription": "## What's New in 1.1.0\r\n\r\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\r\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\r\n- **File viewers**: files open in a viewer that fits them - text editor, hex, property list editor, read-only SQLite browser or Quick Look - and the overflow menu switches the viewer and shows a file's info.\r\n- Localized into 17 languages.\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
           "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
           "size": 4098466
-        },
-        {
-          "version": "1.0.9",
-          "buildNumber": "1.0.9",
-          "date": "2026-12-06T20:19:06Z",
-          "localizedDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-          "size": 3863425
         }
       ]
     },
