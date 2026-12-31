@@ -22,12 +22,28 @@
       "tintColor": "#1C1C1E",
       "category": "utilities",
       "screenshots": [],
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344,
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
       "versions": [
+        {
+          "version": "0.4.12",
+          "buildNumber": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661
+        },
+        {
+          "version": "0.4.9",
+          "buildNumber": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4244297
+        },
         {
           "version": "0.4.8",
           "buildNumber": "0.4.8",
@@ -35,22 +51,6 @@
           "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
           "size": 4244344
-        },
-        {
-          "version": "0.4.6",
-          "buildNumber": "0.4.6",
-          "date": "2026-12-30T15:48:10Z",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: option to remove the Dock background.\n- Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\n\n### Changed\n\n- Reorganized the Home Screen & Dock page: each tweak is a single switch with its settings shown inline.\n- Facet keeps working when you switch to another app and come back, instead of starting over.\n- Completed the English localization.\n\n### Fixed\n\n- Fixed Home Screen icons bunching up, overlapping or misaligning after changing the number of columns or rows.\n- Fixed changing the Dock column count disturbing the Home Screen icon layout.\n- Fixed Chinese full-width punctuation leaving an extra empty space after applying a font.\n- Fixed symbols the font actually contains (math signs, enclosed numbers, misc marks, Greek, …) showing blank after applying a Chinese/Korean font — the replacement now carries the font's full coverage.\n- Fixed brackets/parentheses overlapping into the next character.\n- Lock Screen clock font: fixed digits built from shared shapes rendering wrong, and kept tall digits within the clock's height.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4238354
-        },
-        {
-          "version": "0.4.5",
-          "buildNumber": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267
         }
       ]
     },
@@ -64,12 +64,20 @@
       "tintColor": "#07C160",
       "category": "utilities",
       "screenshots": [],
-      "version": "2.0.5",
-      "versionDate": "2026-12-16T08:43:18Z",
-      "versionDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-      "size": 1152643,
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T08:22:18Z",
+      "versionDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+      "size": 1164982,
       "versions": [
+        {
+          "version": "2.0.6",
+          "buildNumber": "2.0.6",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982
+        },
         {
           "version": "2.0.5",
           "buildNumber": "2.0.5",
@@ -85,14 +93,6 @@
           "localizedDescription": "- 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n- 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）",
           "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
           "size": 1152477
-        },
-        {
-          "version": "2.0.3",
-          "buildNumber": "2.0.3",
-          "date": "2026-12-12T08:55:43Z",
-          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "size": 1138249
         }
       ]
     },
@@ -211,40 +211,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\n## New\n\n- **Line numbers (#148):** the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- **New File (#148):** a folder's ••• menu now has **New File** next to **New Folder**. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\n## Improved\n\n- **hotd0g without choosing a folder:** on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_query usually does the work, so hotd0g is rarely needed there. WQ Files already looked for one in its own Documents folder and in iCloud Drive. If neither works, it now makes a placeholder itself.\n  - Tested on iOS 15.8.8, 16.4, 17.3.1, 18.5, 26.7.1, 27.2.1 and 27.3.1.\n  - The placeholder is used only if it really opens the app folders. Otherwise you can still choose a folder in **Settings → Troubleshooting → hotd0g Local Setup**.\n  - If hotd0g already worked for you, nothing changes.\n- **Nothing covers a picture (#144):** the ✕ on full-screen pictures is gone. Close a picture by swiping from the left edge, or tap once and use the back arrow. If it isn't zoomed, you can also pull it down. With VoiceOver on, the ✕ stays.\n- **Rename is on the left swipe (#145):** swiping a file or folder left now shows **Delete** and **Rename**. Swiping right no longer shows Rename, so on iOS 26 and later it goes back to the previous folder, wherever you swipe.\n- **Protected photo and music folders:** `DCIM`, `PhotoData` and `iTunes_Control` in `/private/var/mobile/Media` hold your photos, videos, synced music and ringtones. WQ Files no longer deletes, moves or renames these folders. You can still delete what's inside, but WQ Files warns you first.\n\n## Fixed\n\n- **Leaving a zoomed picture:** swiping from the left edge now goes back there too. Before, it only moved the picture.\n- **App extensions on iOS 26:** WQ Files now reads a second kind of entry in the iOS app database, so it knows which extension a folder belongs to in more cases. On an iPhone with iOS 26.7.1, it matched 1,471 of 1,472 app and extension folders, up from 1,162 of 1,470.\n\n## Credit\n\nThe placeholder follows the way [Facet](https://github.com/huami1314/Facet) and GestaltX by huami1314 (GPL-3.0) use hotd0g. DoingDog's pull request ([#142](https://github.com/kolbicz/WQFiles/pull/142)) prompted this change. Bionicblood suggested removing the ✕ from pictures ([#144](https://github.com/kolbicz/WQFiles/issues/144)), and JackyVV moving Rename ([#145](https://github.com/kolbicz/WQFiles/issues/145)). Seven17-s suggested line numbers and New File ([#148](https://github.com/kolbicz/WQFiles/issues/148)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
           "size": 4409193
-        }
-      ]
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "subtitle": "免越狱 iOS 定制工具箱（iOS 26–27.3）",
-      "localizedDescription": "Samae 是免越狱 iOS 定制工具箱（iOS 26.0+）：自定义 App 图标与图标主题（支持在线主题源）、动态壁纸、锁屏密码主题、主屏预设、角标、状态栏、隐藏系统开关（液态玻璃、动画等）与设备限制开关，全部支持自动备份。基于 hotd0g / blobswap，部分工具需要 App Group。",
-      "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#FF375F",
-      "category": "utilities",
-      "screenshots": [],
-      "version": "3.0.1",
-      "versionDate": "2026-12-27T12:05:00Z",
-      "versionDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully translated across all 13 languages.\r\n\r\n## Highlights from Samae 3.0\r\n\r\n- **Automatic access** — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\r\n- **A rebuilt wallpaper suite** — Samae Studio’s new layout brings together Morph & Depth, Video Wallpaper, and Landscape Presets. Cloud adds Camlo Official, CAPlayground, Nugget, and Apple collections; Import supports packs, videos, and custom feeds; Vault previews and shares packs.\r\n- **Installed Wallpapers** — a device gallery for Lock Screen and Home Screen snapshots, plus the newest `versions/<N>` copies of `Original.heic` and `portrait-layer_background.HEIC`. Images can be saved to Photos, downloaded, or shared.\r\n- **Native search** — the iOS navigation-bar search field is available in Tools, MobileGestalt, System Tweaks, UIKit, resolution presets, profile switches, and the wallpaper catalogue, as well as app pickers and per-app tools.\r\n- **Smarter app tools** — App Caches groups results by app data, shared App Groups, and extensions, with inline progress and real LaunchServices names and icons. App Launch Images and App Sound Files scan readable folders first.\r\n- **More editing tools** — UIKit now shows readable option names and descriptions with per-app, global, and custom bundle ID editing. The Wallet artwork editor crops photos, adds multiline text, and exports PNGs. Passcode and Dialer themes share a new glass keypad editor.\r\n- **Personalization and maintenance** — Appearance & Themes adds custom card and banner colors, opacity, a background photo, button styles, and glass tool icons. Settings has a new layout, What’s New, manual updates, clearer backups, diagnostics, transfer tools, session logs, and reset options.\r\n- **13 languages** — English, العربية, 简体中文, 繁體中文, 日本語, Русский, Français, Deutsch, Español, हिन्दी, 한국어, Filipino, and Հայերեն.\r\n\r\n## Install\r\n\r\nDownload **`Samae_3.0.1.ipa`** from the assets below. It is an unsigned IPA for iOS 26.0–27.4 beta 1 and can be sideloaded with SideStore, AltStore, LiveContainer, or your own signing service. No pairing file is needed.\r\n\r\nSee the [README](https://github.com/Mikasa-san/Samae#readme) for access modes, signing requirements, and troubleshooting, and the [full changelog](https://github.com/Mikasa-san/Samae/blob/main/CHANGELOG.md) for every release note.",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-      "size": 17784926,
-      "versions": [
-        {
-          "version": "3.0.1",
-          "buildNumber": "3.0.1",
-          "date": "2026-12-27T12:05:00Z",
-          "localizedDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully translated across all 13 languages.\r\n\r\n## Highlights from Samae 3.0\r\n\r\n- **Automatic access** — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\r\n- **A rebuilt wallpaper suite** — Samae Studio’s new layout brings together Morph & Depth, Video Wallpaper, and Landscape Presets. Cloud adds Camlo Official, CAPlayground, Nugget, and Apple collections; Import supports packs, videos, and custom feeds; Vault previews and shares packs.\r\n- **Installed Wallpapers** — a device gallery for Lock Screen and Home Screen snapshots, plus the newest `versions/<N>` copies of `Original.heic` and `portrait-layer_background.HEIC`. Images can be saved to Photos, downloaded, or shared.\r\n- **Native search** — the iOS navigation-bar search field is available in Tools, MobileGestalt, System Tweaks, UIKit, resolution presets, profile switches, and the wallpaper catalogue, as well as app pickers and per-app tools.\r\n- **Smarter app tools** — App Caches groups results by app data, shared App Groups, and extensions, with inline progress and real LaunchServices names and icons. App Launch Images and App Sound Files scan readable folders first.\r\n- **More editing tools** — UIKit now shows readable option names and descriptions with per-app, global, and custom bundle ID editing. The Wallet artwork editor crops photos, adds multiline text, and exports PNGs. Passcode and Dialer themes share a new glass keypad editor.\r\n- **Personalization and maintenance** — Appearance & Themes adds custom card and banner colors, opacity, a background photo, button styles, and glass tool icons. Settings has a new layout, What’s New, manual updates, clearer backups, diagnostics, transfer tools, session logs, and reset options.\r\n- **13 languages** — English, العربية, 简体中文, 繁體中文, 日本語, Русский, Français, Deutsch, Español, हिन्दी, 한국어, Filipino, and Հայերեն.\r\n\r\n## Install\r\n\r\nDownload **`Samae_3.0.1.ipa`** from the assets below. It is an unsigned IPA for iOS 26.0–27.4 beta 1 and can be sideloaded with SideStore, AltStore, LiveContainer, or your own signing service. No pairing file is needed.\r\n\r\nSee the [README](https://github.com/Mikasa-san/Samae#readme) for access modes, signing requirements, and troubleshooting, and the [full changelog](https://github.com/Mikasa-san/Samae/blob/main/CHANGELOG.md) for every release note.",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-          "size": 17784926
-        },
-        {
-          "version": "2.7.1",
-          "buildNumber": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961
         }
       ]
     },
@@ -1206,12 +1172,20 @@
       "tintColor": "#FF9F0A",
       "category": "utilities",
       "screenshots": [],
-      "version": "3.2.31",
-      "versionDate": "2026-12-21T08:03:37Z",
-      "versionDescription": "新增网络诊断（公网IP/归属、TCP计时、DNS、TLS证书、端口连通，一键报告）；大备份导出 ZIP64；清理/SQLite/UI/更新器修复。未签名 IPA，自签名安装，App 内检查更新可拉取。",
-      "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.31/JuheAssistant-3.2.31-unsigned.ipa",
-      "size": 1690588,
+      "version": "3.2.33",
+      "versionDate": "2026-12-31T09:31:19Z",
+      "versionDescription": "精简：删除网络诊断、插件查看提取、IPA 信息，保留授权钥匙。\n修复：状态栏、铃声、容器、备份、清理五组低危修复（回滚用应用前副本、铃声防路径穿越、容器文本编辑失败恢复与符号链接处理、备份导出空间预检与防写满闪退、清理符号链接拦截防误删）。\n未签名 IPA，个人证书自签名安装。SHA-256: 60319a2dfa3488ffe471c8c74285e00774b6a72b83f9842656479c98f8ca88d4",
+      "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.33/JuheAssistant-3.2.33-unsigned.ipa",
+      "size": 1566622,
       "versions": [
+        {
+          "version": "3.2.33",
+          "buildNumber": "3.2.33",
+          "date": "2026-12-31T09:31:19Z",
+          "localizedDescription": "精简：删除网络诊断、插件查看提取、IPA 信息，保留授权钥匙。\n修复：状态栏、铃声、容器、备份、清理五组低危修复（回滚用应用前副本、铃声防路径穿越、容器文本编辑失败恢复与符号链接处理、备份导出空间预检与防写满闪退、清理符号链接拦截防误删）。\n未签名 IPA，个人证书自签名安装。SHA-256: 60319a2dfa3488ffe471c8c74285e00774b6a72b83f9842656479c98f8ca88d4",
+          "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.33/JuheAssistant-3.2.33-unsigned.ipa",
+          "size": 1566622
+        },
         {
           "version": "3.2.31",
           "buildNumber": "3.2.31",
@@ -1227,14 +1201,6 @@
           "localizedDescription": "五 Tab 原生简洁 UI（底部 iOS 27 真机自动液态玻璃）\n\n新增：\n- 数据迁移向导：预览、自动备份目标、逐文件 SHA 校验、失败/一键回滚\n- 插件查看提取：导入 IPA/deb 查看注入插件，单个提取、多选打包 zip\n- IPA 信息：一屏看 Bundle/版本/架构/cryptid/描述文件到期/entitlements/权限/扩展\n- 授权钥匙：沙盒 Token 导入/导出（原理参照 huami1314 Facet/BattLab，界面自有设计）\n\n修复：铃声登记覆盖隐患、Library 授权 fid 优先、删除电池硬编码数据。\n\n未签名 IPA，SHA-256: 3c0745467964b0228bce19484453f525b973bf847cec6305fb739f268103c9a6\n用自己的签名工具自签名安装，可覆盖旧版。",
           "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.26/JuheAssistant-3.2.26-unsigned.ipa",
           "size": 1615780
-        },
-        {
-          "version": "3.2.19",
-          "buildNumber": "3.2.19",
-          "date": "2026-12-15T18:43:35Z",
-          "localizedDescription": "授权 none 修复版\n\n- 没开 iCloud Drive 也能授权：载体三级兜底（CloudDocs → 父目录授权重试 → 自身容器），失败不再永久缓存\n- 删掉会打断连接的控制调用，连接断了自动重连，连接类失败重试一次，不再每次卡 8 秒\n- Library 子目录授权失败自动回退整体授权\n- 电池/铃声失败文案分类：授权失败不再误报成没开共享分析/目录不存在\n- 修 4 个小毛病：重复大文件文案、远程趣味制式死功能、状态栏死状态、更新比较 build\n\nSHA-256: 07a42a5caec0b7c93283ac40d7726492dcb022ab2754a11afad1bb43d40ce9e8\n未签名 IPA，自签名安装，Bundle ID com.nailongpocket.probe 可覆盖旧版。",
-          "downloadURL": "https://github.com/iosjs520/JuheAssistant/releases/download/v3.2.19/JuheAssistant-3.2.19-unsigned.ipa",
-          "size": 1458748
         }
       ]
     },
